@@ -18,3 +18,13 @@
 
 ## User Interface Requirements
 ~~
+
+# Functional Requirements
+
+## Use Cases
+
+## User Story
+
+### 1 - Authentication
+
+### 2 - 

@@ -1,5 +1,10 @@
 ## Document Revision History
-- First Draft (23 Sep 2025)
+
+| Version |     Date    | Description |
+|:-------:|:-----------:|:-----------:|
+| 1.0     | 23 Sep 2025 | First Draft |
+|         |             |             |
+|         |             |             |
 
 ## Project Abstract
 ~~

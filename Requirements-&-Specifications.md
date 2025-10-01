@@ -59,7 +59,7 @@
 - **User Story**
     - As a user who wants personalized policy recommendations, I can enter and edit my personal information such as age, income, residency, and occupation, so that I can receive recommendations for policies that are most relevant to me.
 
-## #**5.2.3 Policy Discovery**
+### **5.2.3 Policy Discovery**
 
  **5.2.3.1 View Personalized Policy Feed**
 

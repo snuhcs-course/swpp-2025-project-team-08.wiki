@@ -1,9 +1,21 @@
-# Date: 20XX-XX-XX (XX:XX - XX:XX) 
-## Alice
-- Yesterday: Fixed bug in login API
-- Today: Implement password reset feature
-- Blockers: Waiting on UI design from Bob
-## Bob
-- Yesterday: Fixed bug in login API
-- Today: Implement password reset feature
-- Blockers: None
+## Date: 2025-10-02 (15:15 - 15:30) 
+### 류선재
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 박원석
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 윤시헌
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이승엽
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이재민
+- Yesterday: Decide Color theme
+- Today: Make frontend Class diagram & system architecture
+- Blockers: Backend tech stack & db scheme decision

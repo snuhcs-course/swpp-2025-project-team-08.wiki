@@ -1,9 +1,10 @@
 # Iteration 1
-## Date: 2025-10-02 (15:15 - 15:30) 
+
+## Date: 2025-09-23 (15:15 - 15:30) 
 ### 류선재
-- Yesterday: dad
-- Today: dasd
-- Blockers: das
+- Yesterday: 
+- Today: 
+- Blockers: 
 ### 박원석
 - Yesterday: 
 - Today: 
@@ -17,14 +18,14 @@
 - Today: 
 - Blockers: 
 ### 이재민
-- Yesterday: Decide Color theme
-- Today: Make frontend Class diagram & system architecture
-- Blockers: Backend tech stack & db scheme decision
-## Date: 2025-10-02 (15:15 - 15:30) 
+- Yesterday: 
+- Today: 
+- Blockers: 
+## Date: 2025-09-24 (15:15 - 15:30) 
 ### 류선재
-- Yesterday: dad
-- Today: dasd
-- Blockers: das
+- Yesterday: 
+- Today: 
+- Blockers: 
 ### 박원석
 - Yesterday: 
 - Today: 
@@ -38,14 +39,14 @@
 - Today: 
 - Blockers: 
 ### 이재민
-- Yesterday: Decide Color theme
-- Today: Make frontend Class diagram & system architecture
-- Blockers: Backend tech stack & db scheme decision
-## Date: 2025-10-02 (15:15 - 15:30) 
+- Yesterday: 
+- Today: 
+- Blockers: 
+## Date: 2025-09-25 (15:15 - 15:30) 
 ### 류선재
-- Yesterday: dad
-- Today: dasd
-- Blockers: das
+- Yesterday: 
+- Today: 
+- Blockers: 
 ### 박원석
 - Yesterday: 
 - Today: 
@@ -59,14 +60,146 @@
 - Today: 
 - Blockers: 
 ### 이재민
-- Yesterday: Decide Color theme
-- Today: Make frontend Class diagram & system architecture
-- Blockers: Backend tech stack & db scheme decision
+- Yesterday: 
+- Today: 
+- Blockers: 
+## Date: 2025-09-26 (15:15 - 15:30) 
+### 류선재
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 박원석
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 윤시헌
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이승엽
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이재민
+- Yesterday: 
+- Today: 
+- Blockers: 
+
+## Date: 2025-09-27 (15:15 - 15:30) 
+### 류선재
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 박원석
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 윤시헌
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이승엽
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이재민
+- Yesterday: 
+- Today: 
+- Blockers: 
+
+## Date: 2025-09-28 (15:15 - 15:30) 
+### 류선재
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 박원석
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 윤시헌
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이승엽
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이재민
+- Yesterday: 
+- Today: 
+- Blockers: 
+
+## Date: 2025-09-29 (15:15 - 15:30) 
+### 류선재
+- Yesterday:
+- Today:
+- Blockers:
+### 박원석
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 윤시헌
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이승엽
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이재민
+- Yesterday: 
+- Today: 
+- Blockers: 
+
+## Date: 2025-09-30 (15:15 - 15:30) 
+### 류선재
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 박원석
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 윤시헌
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이승엽
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이재민
+- Yesterday: 
+- Today: 
+- Blockers: 
+
+## Date: 2025-10-01 (15:15 - 15:30) 
+### 류선재
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 박원석
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 윤시헌
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이승엽
+- Yesterday: 
+- Today: 
+- Blockers: 
+### 이재민
+- Yesterday: 
+- Today: 
+- Blockers: 
+
 ## Date: 2025-10-02 (15:15 - 15:30) 
 ### 류선재
-- Yesterday: dad
-- Today: dasd
-- Blockers: das
+- Yesterday: 
+- Today: 
+- Blockers: 
 ### 박원석
 - Yesterday: 
 - Today: 

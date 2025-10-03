@@ -1,6 +1,6 @@
 # Iteration 1
 
-## Date: 2025-09-23 (15:15 - 15:30) 
+## Date: 2025-09-23
 - 류선재
 
 |  Category  | Content |

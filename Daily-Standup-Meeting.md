@@ -285,7 +285,7 @@
 |:----------:|:-------:|
 | Yesterday: | design few pages & prepare the assets |
 | Today:     | make frontend wireframe |
-| Blockers:  |         |
+| Blockers:  | None |
 
 ## Date: 2025-09-30 (15:15 - 15:30) 
 - 류선재
@@ -325,8 +325,8 @@
 |  Category  | Content |
 |:----------:|:-------:|
 | Yesterday: | make frontend wireframe |
-| Today:     |         |
-| Blockers:  |         |
+| Today:     | Decide Color theme & write class diagram |
+| Blockers:  | None |
 
 ## Date: 2025-10-01 (15:15 - 15:30) 
 - 류선재
@@ -365,7 +365,7 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |  |
+| Yesterday: | None |
 | Today:     | Decide Color theme |
 | Blockers:  | None |
 

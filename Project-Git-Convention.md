@@ -4,10 +4,10 @@
 - one or more teammates should review the Pull Request to merge to main branch.
 - As soon as any crash or merge conflict occurs, report it on slack immediately so that other teammates are aware of the issue.
 
-## Commit message convention
+# Commit message convention
 ### `type(scope) #issue : subject`
 
-## Branch convention
+# Branch convention
 ### `scope/type/issue`
 
 ## type 

@@ -6,9 +6,11 @@
 
 # Commit message convention
 ### `type(scope) #issue : subject`
+> - feat(backend) #3 : add refresh token endpoint
 
 # Branch convention
 ### `scope/type/issue`
+> - frontend/feature/14
 
 ## type 
 ### feat

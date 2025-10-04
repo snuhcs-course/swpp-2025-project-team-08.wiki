@@ -14,10 +14,11 @@ To solve this problem, **'잇다'** is developing a service that helps individua
 
 ## Competitive Landscape
 
-There is two market competitors. _'정부24'_, and _'Wello'_.
+There is two market competitors. '정부24', and 'Wello'.
 But unlike them, our service **'잇다'** can be sharply differentiated by its outstanding personalization and user convenience.
 
-Although two existing services include personalized recommendation feature, '잇다' offers a higher standard - **superior recommendation accuracy and effectiveness in policy matching**.
+Although two existing services include personalized recommendation feature, **'잇다'** offers a higher standard - _**superior recommendation accuracy and effectiveness in policy matching**_.
+
 By offering user-friendly UX/UI and eliminating redundant features, processes and data, we enable users to concentrate solely on the necessary and correct policy information.
 Our use of the ReAct-based LLM ensures real-time data updates, providing users with a level of freshness and quality that significantly surpasses both competing services.
 

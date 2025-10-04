@@ -11,7 +11,7 @@
 '잇다' aims to improve public access to government support policies. By providing personalized recommendations and simplified application assistance based on user data, we make it convenient for everyone to find and utilize support tailored to them. ensuring citizens don't miss out on available benefits.
 
 ## Customer
-~~
+The target customers of '잇다' are all Korean citizens who wish to receive support through government policies but often miss opportunities because the scope of information they need to search is too broad. Regardless of age, gender, occupation, or income level, Itda provides personalized policy recommendations, helping individuals access sufficient support tailored to their needs.
 
 ## Competitive Landscape
 ~~

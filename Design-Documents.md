@@ -7,6 +7,15 @@
 ## 2.2. Class Diagrams and Data Models
 ### 2.2.1. Android Class Diagram
 
+<img width="915" height="740" alt="UML class" src="https://github.com/user-attachments/assets/e60c9c6c-c064-4557-9be9-ef4162bd88a7" />
+
+The frontend class diagram consists of mainly three kind of classes.
+
+- Activity: MainActivity is the main screen of the app. It is responsible for redirecting to login page or showing all pages.
+
+- View Models: There are two view models in our app, which are MainViewModel and AuthViewModel. These view models handle all logic for every pages / auth logic for each.
+
+- Composables: There are various composables rendering corresponding pages layouts. (diagram blocks with @Composable tag)
 
 ### 2.2.2. Backend Class Diagram
 The core database architecture centers on two independent data resources: Users and Programs. The Users entity serves as the singular source for all eligibility data, encompassing demographic and economic factors like age, address, and household income. The Programs entity functions as the repository for all crawlable policy information, detailing the title, administering department, content, and applicable application dates. Crucially, these two main tables are currently unlinked. The system relies on an external matching service to correlate a User's attributes with the qualification criteria extracted from the Program's content to generate personalized recommendations.

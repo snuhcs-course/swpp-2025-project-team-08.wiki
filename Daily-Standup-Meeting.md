@@ -13,9 +13,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: | None |
+| Today:     |github wiki setup|
+| Blockers:  |None |
 
 -윤시헌
 
@@ -54,9 +54,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |github wiki setup|
+| Today:     |Research recommendation algorithms|
+| Blockers:  |None |
 
 -윤시헌
 
@@ -95,9 +95,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |Research recommendation algorithms|
+| Today:     |searching for government open APIs|
+| Blockers:  |None |
 
 -윤시헌
 
@@ -136,17 +136,17 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |search for government open APIs|
+| Today:     |db draft design|
+| Blockers:  |None |
 
 -윤시헌
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: ||
+| Today:     ||
+| Blockers:  ||
 
 - 이승엽
 
@@ -177,9 +177,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |db draft design|
+| Today:     |searching sites for crawling|
+| Blockers:  |None|
 
 -윤시헌
 
@@ -218,9 +218,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |searching sites for crawling|
+| Today:     |None|
+| Blockers:  |Data Center Fire|
 
 -윤시헌
 
@@ -259,9 +259,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |None|
+| Today:     |searching sites for crawling|
+| Blockers:  |None|
 
 -윤시헌
 
@@ -300,9 +300,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |searching sites for crawling|
+| Today:     |db schema design|
+| Blockers:  |None |
 
 -윤시헌
 
@@ -341,9 +341,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |db schema design|
+| Today:     |backend class diagram design|
+| Blockers:  |None |
 
 -윤시헌
 
@@ -382,9 +382,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |backend class diagram design|
+| Today:     |iter2 schedule planning|
+| Blockers:  |None |
 
 -윤시헌
 
@@ -423,9 +423,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |iter2 schedule planning|
+| Today:     |update docs|
+| Blockers:  |None |
 
 -윤시헌
 

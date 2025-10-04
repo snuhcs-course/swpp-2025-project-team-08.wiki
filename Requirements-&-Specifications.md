@@ -10,15 +10,15 @@
 
 A significant portion of government support policy budgets often fails to reach the public due to complex application procedures and fragmented information across various government sites. Individuals frequently miss out on available benefits because existing platforms lack true personalized recommendations and offer poor accessibility to the original, crucial policy documents.
 
-To solve this problem, '잇다' is developing a service that helps individuals easily and conveniently find and utilize support policies tailored specifically to them. We use a ReAct-based LLM approach to unify and automate policy data crawling across all levels of government, creating a single, comprehensive source. Based on user-provided data (age, income, residency, etc.), the system provides personalized policy recommendations, supports keyword search, and simplifies complex government announcements. This includes clear guidance on application procedures and a direct link to the official application page, ultimately maximizing citizen convenience and utilization.
+To solve this problem, **'잇다'** is developing a service that helps individuals easily and conveniently find and utilize support policies tailored specifically to them. We use a ReAct-based LLM approach to unify and automate policy data crawling across all levels of government, creating a single, comprehensive source. Based on user-provided data (age, income, residency, etc.), the system provides personalized policy recommendations, supports keyword search, and simplifies complex government announcements. This includes clear guidance on application procedures and a direct link to the official application page, ultimately maximizing citizen convenience and utilization.
 
 ## Competitive Landscape
 
-There is two market competitors. '정부24', and 'Wello'.
-But unlike them, our service '잇다' can be sharply differentiated by its outstanding personalization and user convenience.
-Although two existing services include personalized recommendation feature, '잇다' offers a higher standard - superior recommendation accuracy and effectiveness in policy matching.
-By offering user-friendly UX/UI and eliminating redundant features, processes and data, we enable users to concentrate solely on the necessary and correct policy information.
-Our use of the ReAct-based LLM ensures real-time data updates, providing users with a level of freshness and quality that significantly surpasses both competing services.
+There is two market competitors. _'정부24'_, and _'Wello'_.
+But unlike them, our service **'잇다'** can be sharply differentiated by its outstanding personalization and user convenience.
+- Although two existing services include personalized recommendation feature, '잇다' offers a higher standard - **superior recommendation accuracy and effectiveness in policy matching**.
+- By offering user-friendly UX/UI and eliminating redundant features, processes and data, we enable users to concentrate solely on the necessary and correct policy information.
+- Our use of the ReAct-based LLM ensures real-time data updates, providing users with a level of freshness and quality that significantly surpasses both competing services.
 |                                      | 정부24 | Wello | 잇다 |
 |:------------------------------------:|:------:|:-----:|:----:|
 | Personalized Recommendation          | O      | O     | O    |

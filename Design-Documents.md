@@ -1,5 +1,9 @@
 # 1. Document Revision History
-~~
+| Version |     Date    | Description |
+|:-------:|:-----------:|:-----------:|
+| 1.0     | 03 Oct 2025 | First Draft |
+| 1.1     | 04 Oct 2025 | Fill the basic design documents  |
+|         |             |             |
 
 # 2. System Design
 ## 2.1. System Architecture

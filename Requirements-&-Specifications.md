@@ -53,50 +53,95 @@ The target customers of '잇다' are all Korean citizens who wish to receive sup
 - **User Story**
     - As a user who wants to leave the service, I can delete my 'It-da' account, so that I can ensure all my data on 'It-da' is deleted.
 
+ **5.2.1.5 ID/Password Recovery **
+
+- **User Story**
+    - As a user who has forgotten my login credentials, I can retrieve my ID by entering my email, and I can reset my password by entering my ID and email, so that I can regain access to my account.
+
 ### **5.2.2 User Profile**
 
  **5.2.2.1 Enter Personalized Information**
 
-- **User Story**
+- **User Story**  
     - As a user who wants personalized policy recommendations, I can enter and edit my personal information such as age, income, residency, and occupation, so that I can receive recommendations for policies that are most relevant to me.
 
-### **5.2.3 Policy Discovery**
+ **5.2.2.2 View Profile Information**
+
+- **User Story**  
+    - As a user, I can view my saved personal information (e.g., name, age, gender, address, marital status, occupation, household size, and income) on my profile page, so that I can confirm the details used for generating personalized policy recommendations.
+
+ **5.2.2.3 Edit Profile Information**
+
+- **User Story**  
+    - As a user, I can update my personal information through the “Edit Personal Info” page, so that I can keep my profile up-to-date and ensure my policy recommendations remain accurate.
+
+ **5.2.2.4 Manage Profile Settings**
+
+- **User Story**  
+    - As a user, I can adjust settings related to my profile (e.g., notification preferences, dark mode, and account settings), so that I can personalize my experience and control how I receive updates.
+
+ **5.2.2.5 Check Notifications**
+
+- **User Story**  
+    - As a user, I can check announcements and app operation policies in the Notification page, so that I stay informed about important updates regarding the service.
+
+ **5.2.2.6 Access FAQ**
+
+- **User Story**  
+    - As a user, I can view frequently asked questions (FAQ) from the settings page, so that I can quickly find answers and resolve common issues without contacting support.
+
+### **5.2.3 Policy recommend**
 
  **5.2.3.1 View Personalized Policy Feed**
 
-- **User Story**
-    - As a user who wants to easily find suitable policies, I can view a list of automatically recommended policies based on my profile information in an SNS feed format, so that I can discover useful support policies without complex searches.
+- **User Story**  
+    - As a user who wants to easily find suitable policies, I can view a personalized feed of recommended policies based on my entered profile information (e.g., age, occupation, income, residency), so that I can discover policies that are most relevant to my situation without complex searches.
 
- **5.2.3.2 Keyword and Natural Language Search**
+ **5.2.3.2 Explore Category-Based Recommendations**
 
-- **User Story**
-    - As a user looking for a specific policy, I can search for policies using keywords or simple sentences, so that I can quickly find policies on specific topics like 'youth scholarships' or 'small business support'.
+- **User Story**  
+    - As a user, I can browse policies organized into categories such as "Youth," "Small Business," or "Household Support," which are tailored according to my personal information, so that I can quickly explore specific types of policies that match my needs.
 
- **5.2.3.3 Filter Search Results**
+ **5.2.3.3 View Detailed Policy Information**
 
-- **User Story**
-    - As a user who wants to narrow down search results, I can filter the results by including or excluding specific keywords, so that I can select the most suitable policies from a long list.
+- **User Story**  
+    - As a user, I can tap a recommended policy card in the feed to open a detailed page with full information (e.g., eligibility, benefits, application steps, deadlines), so that I can clearly understand the policy and take action if it applies to me.
 
- **5.2.3.4 GPS-Based Regional Policy Recommendations**
+ **5.2.3.4 Exclude Specific Keywords**
 
-- **User Story**
-    - As a user who wants to find benefits in my local area, I can receive recommendations for regional policies based on my current location, so that I can discover special support programs offered by local governments in addition to central government policies.
+- **User Story**  
+    - As a user who wants more relevant recommendations, I can exclude certain keywords from the recommendation algorithm, so that I do not see policies that are unrelated or irrelevant to my needs.
 
-### **5.2.4 Application Assistance**
+ **5.2.3.5 Bookmark Policies**
 
- **5.2.4.1 Check Easy-to-Understand Policy Details**
+- **User Story**  
+    - As a user, I can add specific policies to my favorites (bookmark) list, so that I can easily return to them later and continuously track updates or application deadlines.
 
-- **User Story**
-    - As a user who finds government announcements difficult, I can check complex policy details in an easy-to-understand summary, so that I can quickly and clearly grasp the eligibility and application procedures.
+### **5.2.4 Policy Search**
 
- **5.2.4.2 Go Directly to the Official Application Page**
+ **5.2.4.1 Keyword Search for Policies**
 
-- **User Story**
-    - As a user who wants to apply for a policy, I can get a direct link to the official application page from the details page, so that I can start the application process immediately without having to search for the site myself.
+- **User Story**  
+    - As a user looking for a specific type of policy, I can enter a keyword or phrase (e.g., “scholarship,” “small business support”) in the search bar, so that I can quickly find relevant policies without browsing the entire list.
+
+ **5.2.4.2 View Search Results in List Format**
+
+- **User Story**  
+    - As a user, after entering a keyword, I can view a list of matching policies displayed in a structured format (including title, brief description, and eligibility tag), so that I can easily compare policies and identify which ones are relevant to me.
+
+ **5.2.4.3 Access Detailed Policy Information from Results**
+
+- **User Story**  
+    - As a user, I can tap on any policy in the search results list to open its detail page, so that I can review eligibility, benefits, and application procedures in depth before deciding to apply.
 
 ### **5.2.5 Notification**
 
  **5.2.5.1 Receive Personalized Policy Notifications**
 
-- **User Story**
+- **User Story**  
     - As a user who doesn't want to miss important policies, I can receive notifications when new policies relevant to me are registered or when an application period is approaching, so that I can receive benefits in a timely manner without missing the deadline.
+
+ **5.2.5.2 Receive App Policy Update Notifications**
+
+- **User Story**  
+    - As a user, I can receive notifications when the app’s terms of service or operation policies are updated, so that I can stay informed about important changes that may affect my use of the service.

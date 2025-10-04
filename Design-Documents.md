@@ -7,7 +7,7 @@
 ## 2.2. Class Diagrams and Data Models
 ### 2.2.1. Android Class Diagram
 
-<img width="915" height="740" alt="UML class" src="https://github.com/user-attachments/assets/e60c9c6c-c064-4557-9be9-ef4162bd88a7" />
+<img width="1200" height="800" alt="UML class (1)" src="https://github.com/user-attachments/assets/1d7430a5-0620-4b33-ab3b-7d616b8a0871" />
 
 The frontend class diagram consists of mainly three kind of classes.
 

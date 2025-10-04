@@ -37,7 +37,9 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 ~~
 
 ## User Interface Requirements
-~~
+### overall interface
+<img width="1198" height="629" alt="image" src="https://github.com/user-attachments/assets/5ed59438-3897-42f6-863c-7f9cb6d14df1" />
+
 
 # Functional Requirements
 

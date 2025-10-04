@@ -21,9 +21,9 @@
 
 |  Category  | Content |
 |:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+| Yesterday: |None|
+| Today:     |Task Breakdown |
+| Blockers:  |None |
 
 - 이승엽
 
@@ -52,19 +52,12 @@
 
 - 박원석
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |github wiki setup|
-| Today:     |Research recommendation algorithms|
-| Blockers:  |None |
-
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+|  Category  | 박원석 | 윤시헌|
+|:----------:|:-------:|:-------:|
+| Yesterday: |github wiki setup| Task Breakdown  |
+| Today:     |Research recommendation algorithms|brainstorm app features |
+| Blockers:  |None |None | 
+    
 
 - 이승엽
 
@@ -93,19 +86,12 @@
 
 - 박원석
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |Research recommendation algorithms|
-| Today:     |searching for government open APIs|
-| Blockers:  |None |
+|  Category  | 박원석| 윤시헌 |
+|:----------:|:-------:|:-------:|
+| Yesterday: |Research recommendation algorithms|brainstorm app features|
+| Today:     |searching for government open APIs|None|
+| Blockers:  |None |None|
 
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
 
 - 이승엽
 
@@ -132,21 +118,13 @@
 | Today:     |         |
 | Blockers:  |         |
 
-- 박원석
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |search for government open APIs|
-| Today:     |db draft design|
-| Blockers:  |None |
+|  Category  | 박원석 | 윤시헌 |
+|:----------:|:-------:|:-------:|
+| Yesterday: |search for government open APIs| None|
+| Today:     |db draft design|None|
+| Blockers:  |None |None|
 
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: ||
-| Today:     ||
-| Blockers:  ||
 
 - 이승엽
 
@@ -173,21 +151,12 @@
 | Today:     |         |
 | Blockers:  |         |
 
-- 박원석
+|  Category  | 박원석 | 윤시헌 |
+|:----------:|:-------:|:-------:|
+| Yesterday: |db draft design|None|
+| Today:     |searching sites for crawling|None|
+| Blockers:  |None|None|
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |db draft design|
-| Today:     |searching sites for crawling|
-| Blockers:  |None|
-
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
 
 - 이승엽
 
@@ -214,21 +183,13 @@
 | Today:     |         |
 | Blockers:  |         |
 
-- 박원석
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |searching sites for crawling|
-| Today:     |None|
-| Blockers:  |Data Center Fire|
+|  Category  | 박원석 |윤시헌|
+|:----------:|:-------:|:-------:|
+| Yesterday: |searching sites for crawling|None|
+| Today:     |None|Explore Design references|
+| Blockers:  |Data Center Fire|None|
 
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
 
 - 이승엽
 
@@ -255,21 +216,12 @@
 | Today:     |         |
 | Blockers:  |         |
 
-- 박원석
+|  Category  | 박원석 | 윤시헌 |
+|:----------:|:-------:|:-------:|
+| Yesterday: |None|Explore Design references|
+| Today:     |searching sites for crawling|Created initial wireframes|
+| Blockers:  |None|None|
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |None|
-| Today:     |searching sites for crawling|
-| Blockers:  |None|
-
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
 
 - 이승엽
 
@@ -288,165 +240,36 @@
 | Blockers:  | None |
 
 ## Date: 2025-09-30 (15:15 - 15:30) 
-- 류선재
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+|  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
+|:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
+| Yesterday: | |searching sites for crawling|Created initial wireframes||make frontend wireframe |
+| Today:     | |db schema design|Thinking about the color theme||Decide Color theme & write class diagram |
+| Blockers:  | |None |None ||None |
 
-- 박원석
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |searching sites for crawling|
-| Today:     |db schema design|
-| Blockers:  |None |
-
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이승엽
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이재민
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: | make frontend wireframe |
-| Today:     | Decide Color theme & write class diagram |
-| Blockers:  | None |
 
 ## Date: 2025-10-01 (15:15 - 15:30) 
-- 류선재
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+|  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
+|:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
+| Yesterday: | |db schema design|Thinking about the color theme| |None  |
+| Today:     | |backend class diagram design|Research government institutions||Decide Color theme |
+| Blockers:  | |None |None ||None |
 
-- 박원석
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |db schema design|
-| Today:     |backend class diagram design|
-| Blockers:  |None |
-
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이승엽
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이재민
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: | None |
-| Today:     | Decide Color theme |
-| Blockers:  | None |
 
 ## Date: 2025-10-02 (15:15 - 15:30) 
-- 류선재
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 박원석
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |backend class diagram design|
-| Today:     |iter2 schedule planning|
-| Blockers:  |None |
-
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이승엽
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이재민
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: | Decide Color theme |
-| Today:     | Make frontend Class diagram & system architecture |
-| Blockers:  | Backend tech stack & db scheme decision |
+|  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
+|:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
+| Yesterday: | |backend class diagram design|Thinking about the color theme| |Decide Color theme|
+| Today:     | |iter2 schedule planning|Research government institutions||Make frontend Class diagram & system architecture |
+| Blockers:  | |None |None ||Backend tech stack & db scheme decision|
 
 ## Date: 2025-10-02 (14:00 - 14:15) 
-- 류선재
 
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
+|  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
+|:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
+| Yesterday: | |iter2 schedule planning|Research government institutions| |None|
+| Today:     | |update docs|Github Wiki - User interface Requirements||Make frontend Class diagram & system architecture |
+| Blockers:  | |None |None ||Backend tech stack & db scheme decision|
 
-- 박원석
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |iter2 schedule planning|
-| Today:     |update docs|
-| Blockers:  |None |
-
--윤시헌
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이승엽
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: |         |
-| Today:     |         |
-| Blockers:  |         |
-
-- 이재민
-
-|  Category  | Content |
-|:----------:|:-------:|
-| Yesterday: | None    |
-| Today:     | Make frontend Class diagram & system architecture |
-| Blockers:  | Backend tech stack & db scheme decision |

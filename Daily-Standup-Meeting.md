@@ -95,13 +95,21 @@
 | Today:     | |update docs|Github Wiki - User interface Requirements||Make frontend Class diagram & system architecture |
 | Blockers:  | |None |None ||Backend tech stack & db scheme decision|
 
+## Date: 2025-10-04 (10:45 - 11:00) 
+
+|  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
+|:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
+| Yesterday: | | | | | Make frontend Class diagram |
+| Today:     | | | | | write github wiki |
+| Blockers:  | | | | | None |
+
 ## Date: 2025-10-05 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: | | | | | write github wiki |
+| Today:     | | | | | summarize iteration1 & submit the assignment |
+| Blockers:  | | | | | None |
 
 ## Date: 2025-10-06 (10:45 - 11:00) 
 

@@ -8,7 +8,7 @@
 
 ## Project Abstract
 
-'잇다' aims to significantly improve public access to government support policies . By addressing complex procedures and fragmented information, we make it easy and convenient for everyone to find and utilize support tailored to them. We use a ReAct-based LLM to unify policy crawling from all government levels. The system provides personalized recommendations, natural language search, and simplified application assistance based on user data, ensuring citizens don't miss out on available benefits.
+'잇다' aims to improve public access to government support policies. By providing personalized recommendations and simplified application assistance based on user data, we make it convenient for everyone to find and utilize support tailored to them. ensuring citizens don't miss out on available benefits.
 
 ## Customer
 ~~

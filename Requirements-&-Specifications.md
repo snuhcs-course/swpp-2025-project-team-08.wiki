@@ -8,10 +8,9 @@
 
 ## Project Abstract
 
-'잇다' aims to improve public access to government support policies. By providing personalized recommendations and simplified application assistance based on user data, we make it convenient for everyone to find and utilize support tailored to them. ensuring citizens don't miss out on available benefits.
+A significant portion of government support policy budgets often fails to reach the public due to complex application procedures and fragmented information across various government sites. Individuals frequently miss out on available benefits because existing platforms lack true personalized recommendations and offer poor accessibility to the original, crucial policy documents.
 
-## Customer
-The target customers of '잇다' are all Korean citizens who wish to receive support through government policies but often miss opportunities because the scope of information they need to search is too broad. Regardless of age, gender, occupation, or income level, Itda provides personalized policy recommendations, helping individuals access sufficient support tailored to their needs.
+To solve this problem, '잇다' is developing a service that helps individuals easily and conveniently find and utilize support policies tailored specifically to them. We use a ReAct-based LLM approach to unify and automate policy data crawling across all levels of government, creating a single, comprehensive source. Based on user-provided data (age, income, residency, etc.), the system provides personalized policy recommendations, supports keyword search, and simplifies complex government announcements. This includes clear guidance on application procedures and a direct link to the official application page, ultimately maximizing citizen convenience and utilization.
 
 ## Competitive Landscape
 ~~

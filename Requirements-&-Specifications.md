@@ -38,7 +38,7 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 
 ## User Interface Requirements
 ### ITDA overall interface
-<img width="1178" height="637" alt="image" src="https://github.com/user-attachments/assets/3a499548-f9a3-42b9-ad55-040e5d373e0e" />
+<img width="1178" height="560" alt="image" src="https://github.com/user-attachments/assets/3a499548-f9a3-42b9-ad55-040e5d373e0e" />
 
 
 [proto link](https://www.figma.com/proto/0VnjG6uwgqlo9pvtwLUAZw/%EC%9E%87%EB%8B%A4---SWPP-Team-08?node-id=68-2805&p=f&t=BSIXPTbvcN20Uthf-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)

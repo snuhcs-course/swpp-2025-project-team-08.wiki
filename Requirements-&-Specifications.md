@@ -58,7 +58,7 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 
 - As a user who wants to leave the service, I can delete my 'It-da' account, so that I can ensure all my data on 'It-da' is deleted.
 
- **5.2.1.5 ID/Password Recovery **
+ **5.2.1.5 ID/Password Recovery**
 
 - As a user who has forgotten my login credentials, I can retrieve my ID by entering my email, and I can reset my password by entering my ID and email, so that I can regain access to my account.
 

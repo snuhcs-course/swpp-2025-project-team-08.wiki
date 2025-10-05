@@ -124,6 +124,8 @@
 | Today:     |complement user story |None |Add error page on wireframe | Github wiki - Non functional Requirements| Finalizing iteration1 |
 | Blockers:  |None|None |None | None| None |
 
+# Iteration 2
+
 ## 2025-10-06 
 - (10:45 - 11:00) 
 

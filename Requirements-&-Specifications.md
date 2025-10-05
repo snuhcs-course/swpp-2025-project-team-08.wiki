@@ -135,7 +135,13 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 - As a user, I can receive notifications when the app’s terms of service or operation policies are updated, so that I can stay informed about important changes that may affect my use of the service.
 
 # 6. Non-functional Requirements
-~~
+# 6. Non-functional Requirements
+| Requirement | Details |
+|-------------|------------|
+|1.Information Reliability & Accuracy|The system must guarantee the accuracy and timeliness of all policy information. It will implement a regular, automated data verification and synchronization process with official government sources|
+|2.Intuitive and User-Friendly Interface|The system's design will prioritize usability to cater to a wide demographic, including those less familiar with technology. The interface will emulate the intuitive design of popular social media apps like Instagram for the policy feed, and all complex government terminology will be automatically converted by the LLM into simple, easy-to-understand language to enhance readability and user comprehension.|
+|3.Personalization|The core of the service is to provide a truly personalized feed. The system must go beyond simple keyword matching to deeply analyze the user's comprehensive profile, including their gender, age, occupation, and family relationships, to recommend policies that are perfectly suited for the user.|
+|4.Security|As the service handles highly sensitive personal information, security is a critical requirement. All sensitive user data stored across servers will be protected with encryption, while JWT token-based access control will be enforced to safeguard all sensitive API endpoints|
 
 # 7. User Interface Requirements
 ### ITDA overall interface

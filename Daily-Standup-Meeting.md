@@ -107,9 +107,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: |Write user story| | | System Architecture| write github wiki |
-| Today:     | | | | Github wiki - Non functional Requirements| Finalizing iteration1 |
-| Blockers:  |None| | | None| None |
+| Yesterday: |Write user story|modify class diagram |None | System Architecture| write github wiki |
+| Today:     |complement user story |None |Add error page on wireframe | Github wiki - Non functional Requirements| Finalizing iteration1 |
+| Blockers:  |None|None |None | None| None |
 
 ## Date: 2025-10-06 (10:45 - 11:00) 
 

@@ -135,7 +135,6 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 - As a user, I can receive notifications when the app’s terms of service or operation policies are updated, so that I can stay informed about important changes that may affect my use of the service.
 
 # 6. Non-functional Requirements
-# 6. Non-functional Requirements
 | Requirement | Details |
 |-------------|------------|
 |1.Information Reliability & Accuracy|The system must guarantee the accuracy and timeliness of all policy information. It will implement a regular, automated data verification and synchronization process with official government sources|

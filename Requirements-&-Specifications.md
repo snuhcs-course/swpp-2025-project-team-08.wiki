@@ -2,9 +2,9 @@
 
 | Version |     Date    | Description |
 |:-------:|:-----------:|:-----------:|
-| 1.0     | 23 Sep 2025 | First Draft |
-| 1.1     | 04 Oct 2025 | Fill the basic requirements & specs of the project            |
-|         |             |             |
+| 1.0.0   | 23 Sep 2025 | First Draft |
+| 1.1.0   | 04 Oct 2025 | Fill the basic requirements & specs of the project            |
+| 1.1.1   | 05 Oct 2025 | Add details and complete the low-fidelity docs |
 
 # 2. Project Abstract
 

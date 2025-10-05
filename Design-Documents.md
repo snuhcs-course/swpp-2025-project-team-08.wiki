@@ -37,5 +37,6 @@ The core database architecture centers on two independent data resources: Users 
 
 # 3. Testing Plan
 
+### Unit Testing & Integration Testing
 
-~~
+### Acceptance Testing

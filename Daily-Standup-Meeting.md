@@ -108,7 +108,7 @@
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
 | Yesterday: |Write user story| | | | write github wiki |
-| Today:     | | | | | summarize iteration1 & submit the assignment |
+| Today:     | | | | | Finalizing iteration1 |
 | Blockers:  |None| | | | None |
 
 ## Date: 2025-10-06 (10:45 - 11:00) 

@@ -8,6 +8,9 @@
 # 2. System Design
 ## 2.1. System Architecture
 
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/b4b4204c-4835-42ca-84f6-eeb09588c31c" />
+
+
 ## 2.2. Class Diagrams and Data Models
 ### 2.2.1. Android Class Diagram
 

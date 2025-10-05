@@ -99,9 +99,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: |Write Target Customer| | | None| Make frontend Class diagram |
-| Today:     |Write user story| | |System Architecture | write github wiki |
-| Blockers:  |None| | | None| None |
+| Yesterday: |Write Target Customer|update docs | | None| Make frontend Class diagram |
+| Today:     |Write user story|modify backend class diagram | |System Architecture | write github wiki |
+| Blockers:  |None| None | None | None| None |
 
 ## Date: 2025-10-05 (10:45 - 11:00) 
 

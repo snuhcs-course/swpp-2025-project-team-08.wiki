@@ -1,4 +1,4 @@
-## 1. Document Revision History
+# 1. Document Revision History
 
 | Version |     Date    | Description |
 |:-------:|:-----------:|:-----------:|
@@ -6,13 +6,13 @@
 | 1.1     | 04 Oct 2025 | Fill the basic requirements & specs of the project            |
 |         |             |             |
 
-## 2. Project Abstract
+# 2. Project Abstract
 
 A significant portion of government support policy budgets often fails to reach the public due to complex application procedures and fragmented information across various government sites. Individuals frequently miss out on available benefits because existing platforms lack true personalized recommendations and offer poor accessibility to the original, crucial policy documents.
 
 To solve this problem, **'잇다'** is developing a service that helps individuals easily and conveniently find and utilize support policies tailored specifically to them. We use a ReAct-based LLM approach to unify and automate policy data crawling across all levels of government, creating a single, comprehensive source. Based on user-provided data (age, income, residency, etc.), the system provides personalized policy recommendations, supports keyword search, and simplifies complex government announcements. This includes clear guidance on application procedures and a direct link to the official application page, ultimately maximizing citizen convenience and utilization.
 
-## 3. Competitive Landscape
+# 3. Competitive Landscape
 
 There is two market competitors. '정부24', and 'Wello'.
 But unlike them, our service **'잇다'** can be sharply differentiated by its outstanding personalization and user convenience.
@@ -151,10 +151,10 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 - **User Story**  
     - As a user, I can receive notifications when the app’s terms of service or operation policies are updated, so that I can stay informed about important changes that may affect my use of the service.
 
-## 5. Non-functional Requirements
+# 5. Non-functional Requirements
 ~~
 
-## 6. User Interface Requirements
+# 6. User Interface Requirements
 ### ITDA overall interface
 <img width="1178" height="560" alt="image" src="https://github.com/user-attachments/assets/3a499548-f9a3-42b9-ad55-040e5d373e0e" />
 

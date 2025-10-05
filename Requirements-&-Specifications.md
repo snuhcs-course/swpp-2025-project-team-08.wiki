@@ -143,7 +143,7 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 |4.Security|As the service handles highly sensitive personal information, security is a critical requirement. All sensitive user data stored across servers will be protected with encryption, while JWT token-based access control will be enforced to safeguard all sensitive API endpoints|
 
 # 7. User Interface Requirements
-### ITDA overall interface
+### 잇다 overall interface
 <img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/dcca88c8-d90f-4e0d-a332-bdd196423478" />
 
 [proto link](

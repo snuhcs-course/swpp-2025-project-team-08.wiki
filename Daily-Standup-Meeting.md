@@ -4,112 +4,112 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |None |None| |None|
-| Today:     | |github wiki setup|Task Breakdown||write User story |
-| Blockers:  | |None |None ||None |
+| Yesterday: |None |None |None| |None|
+| Today:     |Task Breakdown|github wiki setup|Task Breakdown||write User story |
+| Blockers:  |None |None |None ||None |
 
 ## Date: 2025-09-24 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | github wiki setup | Task Breakdown | | write User story |
-| Today:     | | Research recommendation algorithms| brainstorm app features | | Task listing |
-| Blockers:  | | None | None | | None |
+| Yesterday: |Task Breakdown| github wiki setup | Task Breakdown | | write User story |
+| Today:     |List up app features| Research recommendation algorithms| brainstorm app features | | Task listing |
+| Blockers:  |None| None | None | | None |
 
 ## Date: 2025-09-25 (15:15 - 15:30) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |Research recommendation algorithms | brainstorm app features | | Task listing |
-| Today:     | | searching for government open APIs | None | | plan iteration 1 schedule |
-| Blockers:  | | None | None | | None |
+| Yesterday: |List up app features|Research recommendation algorithms | brainstorm app features | | Task listing |
+| Today:     |List up app features| searching for government open APIs | None | | plan iteration 1 schedule |
+| Blockers:  |None| None | None | | None |
 
 
 ## Date: 2025-09-26 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | search for government open APIs | None | | None |
-| Today:     | | db draft design | None | | plan iteration 1 schedule |
-| Blockers:  | | None | None | | None |
+| Yesterday: |List up app features| search for government open APIs | None | | None |
+| Today:     |List up app tasks| db draft design | None | | plan iteration 1 schedule |
+| Blockers:  |None| None | None | | None |
 
 
 ## Date: 2025-09-27 (10:45 - 11:00)  
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | db draft design| None | | None |
-| Today:     | | searching sites for crawling| None | | plan iteration 1 schedule |
-| Blockers:  | | None | None | | None |
+| Yesterday: |List up app tasks| db draft design| None | | None |
+| Today:     |List up app tasks| searching sites for crawling| None | | plan iteration 1 schedule |
+| Blockers:  |None| None | None | | None |
 
 
 ## Date: 2025-09-28 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |searching sites for crawling|None| | plan iteration 1 schedule |
-| Today:     | |None|Explore Design references| | make frontend wireframe |
-| Blockers:  | | None | None | | None |
+| Yesterday: |List up app tasks|searching sites for crawling|None| | plan iteration 1 schedule |
+| Today:     |make frontend wireframe|None|Explore Design references| | make frontend wireframe |
+| Blockers:  |None| None | None | | None |
 
 
 ## Date: 2025-09-29 (10:45 - 11:00)  
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |None|Explore Design references| | design few pages & prepare the assets |
-| Today:     | |searching sites for crawling|Created initial wireframes| |make frontend wireframe |
-| Blockers:  | |None|None| | None |
+| Yesterday: |make frontend wireframe|None|Explore Design references| | design few pages & prepare the assets |
+| Today:     |make frontend wireframe|searching sites for crawling|Created initial wireframes| |make frontend wireframe |
+| Blockers:  |None|None|None| | None |
 
 
 ## Date: 2025-09-30 (15:15 - 15:30) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |searching sites for crawling|Created initial wireframes||make frontend wireframe |
-| Today:     | |db schema design|Thinking about the color theme||Decide Color theme & write class diagram |
-| Blockers:  | |None |None ||None |
+| Yesterday: |make frontend wireframe|searching sites for crawling|Created initial wireframes||make frontend wireframe |
+| Today:     |Design app pages|db schema design|Thinking about the color theme||Decide Color theme & write class diagram |
+| Blockers:  |None|None |None ||None |
 
 
 ## Date: 2025-10-01 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |db schema design|Thinking about the color theme| |None  |
-| Today:     | |backend class diagram design|Research government institutions||Decide Color theme |
-| Blockers:  | |None |None ||None |
+| Yesterday: |Design app pages|db schema design|Thinking about the color theme| |None  |
+| Today:     |Design app pages|backend class diagram design|Research government institutions||Decide Color theme |
+| Blockers:  |None|None |None ||None |
 
 
 ## Date: 2025-10-02 (15:15 - 15:30) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |backend class diagram design|Thinking about the color theme| |Decide Color theme|
-| Today:     | |iter2 schedule planning|Research government institutions||Make frontend Class diagram & system architecture |
-| Blockers:  | |None |None ||Backend tech stack & db scheme decision|
+| Yesterday: |Design app pages|backend class diagram design|Thinking about the color theme| |Decide Color theme|
+| Today:     |Design app pages|iter2 schedule planning|Research government institutions||Make frontend Class diagram & system architecture |
+| Blockers:  |None|None |None ||Backend tech stack & db scheme decision|
 
 ## Date: 2025-10-03 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |iter2 schedule planning|Research government institutions| |None|
-| Today:     | |update docs|Github Wiki - User interface Requirements||Make frontend Class diagram & system architecture |
-| Blockers:  | |None |None ||Backend tech stack & db scheme decision|
+| Yesterday: |Design app pages|iter2 schedule planning|Research government institutions| |None|
+| Today:     |Write Target Customer|update docs|Github Wiki - User interface Requirements||Make frontend Class diagram & system architecture |
+| Blockers:  |None|None |None ||Backend tech stack & db scheme decision|
 
 ## Date: 2025-10-04 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | Make frontend Class diagram |
-| Today:     | | | | | write github wiki |
-| Blockers:  | | | | | None |
+| Yesterday: |Write Target Customer| | | | Make frontend Class diagram |
+| Today:     |Write user story| | | | write github wiki |
+| Blockers:  |None| | | | None |
 
 ## Date: 2025-10-05 (10:45 - 11:00) 
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | write github wiki |
+| Yesterday: |Write user story| | | | write github wiki |
 | Today:     | | | | | summarize iteration1 & submit the assignment |
-| Blockers:  | | | | | None |
+| Blockers:  |None| | | | None |
 
 ## Date: 2025-10-06 (10:45 - 11:00) 
 

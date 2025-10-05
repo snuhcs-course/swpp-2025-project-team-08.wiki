@@ -14,7 +14,7 @@ To solve this problem, **'잇다'** is developing a service that helps individua
 
 # 3. Customer
 
-~~
+The target customers of Itda are all Korean citizens who wish to receive support through government policies but often miss opportunities because the scope of information they need to search is too broad. Regardless of age, gender, occupation, or income level, Itda provides personalized policy recommendations, helping individuals access sufficient support tailored to their needs.
 
 # 4. Competitive Landscape
 

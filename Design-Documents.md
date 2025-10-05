@@ -29,7 +29,7 @@ The core database architecture centers on two independent data resources: Users 
 <img style="max-width: 100%; height: auto;" alt="backend_class_diagram" src="https://github.com/user-attachments/assets/dfd03e94-aa70-4448-b118-4c3dfd0d579d" />
 
 ### 2.2.3. DB Model
-**E-R Diagram**
+**DB Schema**
 
 <img style="max-width: 100%; height: auto;" alt="er_diagram" src="https://github.com/user-attachments/assets/e6d5739b-a02a-463d-9a7e-7aaef85df6bc" />
 

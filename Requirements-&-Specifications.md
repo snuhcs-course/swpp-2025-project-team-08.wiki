@@ -144,7 +144,7 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 
 # 7. User Interface Requirements
 ### 7.1 잇다 overall interface
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/dcca88c8-d90f-4e0d-a332-bdd196423478" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/b668fa40-d0eb-4c47-8f8e-107d461a38fb" />
 
 [proto link](
 https://www.figma.com/proto/0VnjG6uwgqlo9pvtwLUAZw/%EC%9E%87%EB%8B%A4---SWPP-Team-08?node-id=68-2805&p=f&t=BSIXPTbvcN20Uthf-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)

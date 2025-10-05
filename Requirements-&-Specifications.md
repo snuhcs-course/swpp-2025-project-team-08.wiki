@@ -36,11 +36,9 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 
 # 5. Functional Requirements
 
-## 5.1 Use Cases
+## **5.1 User Stories**
 
-## **5.2 User Stories**
-
-### **5.2.1 Authentication**
+### **5.1.1 Authentication**
 
 ### User Story
 
@@ -61,7 +59,7 @@ As a user, I want to securely manage my account by registering, logging in and o
     - **When** the user selects "Forgot Password?" and submits their registered email.
     - **Then** the user receives an email with instructions to reset their password.
 
-### 5.2.2. User Profile
+### 5.1.2. User Profile
 
 ### User Story
 
@@ -86,7 +84,7 @@ As a user, I want to securely manage my account by registering, logging in and o
     - And **When** I view my policy recommendations
     - **Then** the displayed list is generated based on my **up-to-date personal information** and **does not contain policies with my excluded keywords**
 
-### **5.2.3 Policy Recommendation**
+### **5.1.3 Policy Recommendation**
 
 ### **User Story**
 
@@ -104,7 +102,7 @@ As a user, I want to securely manage my account by registering, logging in and o
     - And **When** I click a star button on the right-upper corner of a policy page I want to keep track of
     - **Then** I can bookmark it to my favorites list for later review
 
-### **5.2.4 Policy Search**
+### **5.1.4 Policy Search**
 
 ### **User Story**
 
@@ -122,7 +120,7 @@ As a user, I want to securely manage my account by registering, logging in and o
     - And **When** I click back button
     - **Then** I return to the search results page with my previous keyword and results remained visible for continued browsing
 
-### **5.2.5 Notification**
+### **5.1.5 Notification**
 
 ### **User Story**
 

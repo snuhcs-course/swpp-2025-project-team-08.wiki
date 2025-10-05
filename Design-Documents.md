@@ -35,7 +35,26 @@ The core database architecture centers on two independent data resources: Users 
 
 
 # 3. Testing Plan
+- Our testing strategy for '잇다' is designed to validate both the technical architecture and the core business value: providing reliable, highly personalized policy information. We focus on ensuring the robustness of our MVVM architecture on the frontend and the performance of our API services on the backend.
 
-### Unit Testing & Integration Testing
+### 3.1. Unit Testing & Integration Testing
 
-### Acceptance Testing
+- The objective is to validate that each software unit performs as designed and that different modules work correctly together, particularly the data flow between the UI layer and the backend.
+
+| Target                       | Framework & Tools        | Objective & Scope                                                                                                                                                                                                                                                                                                                     | Coverage Goal                                                      |
+|--|------|------|------------|
+| Frontend (Android App)       | JUnit 4, MockK, Espresso | To validate the business logic within the ViewModel layer. Integration tests will verify the crucial interactions between ViewModels and the Repository, ensuring correct API communication and robust data flow throughout the app. Scope includes visibility, operations, and contents of UI elements like buttons and text fields. | N/A (Focus on critical ViewModel logic and data flow)              |
+| Backend (Spring Boot/Python) | Django's test framework  | To validate API calls and the core logic within the server's control and data layers. Emphasis is placed on testing the logic in views.py and models.py files.                                                                                                                                                                        | > 80% of important code, excluding auto-generated migration files. |
+
+
+### 3.2 Acceptance Testing
+
+- Acceptance testing will use the defined User Stories and Acceptance Criteria to confirm that the system meets the functional requirements from a user perspective.
+
+| Functional Area (User Story) | Key Criteria to Validate                                                                                                                                                                                     |
+|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Authentication               | Secure registration and login, automatic session management (JWT), and the process for recovering forgotten credentials.                                                                                     |
+| User Profile                 | Enforcing required initial profile completion, successful viewing and editing of personal information (e.g., age, income, occupation), and the effective exclusion of policies based on designated keywords. |
+| Policy Recommendation        | Display of a personalized and categorized feed based on the user's comprehensive profile. Validation of navigation to the detailed policy page and the ability to bookmark policies.                         |
+| Policy Search                | Successful search initiation via keyword, presentation of structured results (title, summary, tags), navigation to the detail page, and maintaining the previous search results upon returning.              |
+| Notification                 | Timely receipt of push notifications for new matching policies or approaching application deadlines, and direct navigation to the policy detail page upon tapping the notification.                          |

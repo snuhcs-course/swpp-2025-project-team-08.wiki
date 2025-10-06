@@ -131,9 +131,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |Complement User Story |modify be class diagram |Add error page on wireframe |Github wiki - Non functional |finalizing iteration 1 |
+| Today:     |None |modify iter2 schedule |research about Jetpack compose |None |implement mainviewmodel |
+| Blockers:  |None |None |None |None |None |
 
 ## 2025-10-07
 - (10:45 - 11:00) 

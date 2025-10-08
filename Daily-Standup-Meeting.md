@@ -149,9 +149,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |None|Add additional schedule|do codelabs of jetpack compose-basics|implement Web crawler|None|
+| Today:     |Research about Jetpack|Backend repo setup|implement login page UI|implement Web crawler|implement mainviewmodel|
+| Blockers:  |None|None|None|None|None|
 
 ## 2025-10-09
 - (10:45 - 11:00) 

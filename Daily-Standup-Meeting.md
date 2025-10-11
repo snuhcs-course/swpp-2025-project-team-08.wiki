@@ -167,9 +167,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: | research about langchain | None | implement login page UI | implement Web crawler | None |
+| Today:     | None | GCP setup | implement login page UI | None | MVVM model setup |
+| Blockers:  | none | None | None | None | None |
 
 ## 2025-10-11 
 - (10:45 - 11:00) 

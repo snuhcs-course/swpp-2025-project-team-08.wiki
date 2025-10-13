@@ -194,9 +194,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |None|None|implement signup page UI|configure db to save the collected data|None|
+| Today:     |research about MVVM model|make cicd file|implement auth viewmodel|configure db to save the collected data|MVVM model setup|
+| Blockers:  |None|None|None|None|None|
 
 ## 2025-10-14
 - (10:45 - 11:00)  

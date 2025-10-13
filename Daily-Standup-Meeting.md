@@ -177,7 +177,7 @@
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
 | Yesterday: |None |GCP setup |implement login page UI |None   |None  |
-| Today:     |implement profile page UI |implement signip api |implement signup page UI |implement Web crawler |MVVM model setup |
+| Today:     |implement profile page UI |implement signup api |implement signup page UI |implement Web crawler |MVVM model setup |
 | Blockers:  |None |None |None |None |None |
 
 ## 2025-10-12

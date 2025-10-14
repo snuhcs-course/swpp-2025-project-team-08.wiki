@@ -141,7 +141,7 @@
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
 | Yesterday: |None|None|None|None|None|
-| Today:     |Research about Jetpack|Add additional schedule|Research about Jetpack compose|Implement Web Crawling|Implement Mainviewmodel|
+| Today:     |Research about Jetpack|Add additional schedule|Research about Jetpack compose|implement data pipeline|Implement Mainviewmodel|
 | Blockers:  |None|None|None|None|None|
 
 ## 2025-10-08 
@@ -149,8 +149,8 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: |None|Add additional schedule|do codelabs of jetpack compose-basics|implement Web crawler|None|
-| Today:     |Research about Jetpack|Backend repo setup|implement login page UI|implement Web crawler|implement mainviewmodel|
+| Yesterday: |None|Add additional schedule|do codelabs of jetpack compose-basics|implement data pipeline|None|
+| Today:     |Research about Jetpack|Backend repo setup|implement login page UI|implement data pipeline|implement mainviewmodel|
 | Blockers:  |None|None|None|None|None|
 
 ## 2025-10-09
@@ -158,8 +158,8 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: |Research about Jetpack|Backend repo setup|None|implement Web crawler|None|
-| Today:     |Research about Langchain|GCP setting|implement login page UI|implement Web crawler|MVVM model setup|
+| Yesterday: |Research about Jetpack|Backend repo setup|None|implement data pipeline|None|
+| Today:     |Research about Langchain|GCP setting|implement login page UI|implement data pipeline|MVVM model setup|
 | Blockers:  |None|None|None|None|None|
 
 ## 2025-10-10
@@ -167,7 +167,7 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | research about langchain | None | implement login page UI | implement Web crawler | None |
+| Yesterday: | research about langchain | None | implement login page UI | implement data pipeline | None |
 | Today:     | None | GCP setup | implement login page UI | None | MVVM model setup |
 | Blockers:  | none | None | None | None | None |
 
@@ -177,7 +177,7 @@
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
 | Yesterday: |None |GCP setup |implement login page UI |None   |None  |
-| Today:     |implement profile page UI |implement signup api |implement signup page UI |implement Web crawler |MVVM model setup |
+| Today:     |implement profile page UI |implement signup api |implement signup page UI | implement data pipeline |MVVM model setup |
 | Blockers:  |None |None |None |None |None |
 
 ## 2025-10-12
@@ -185,7 +185,7 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: |None|implement signup api|implement signup page UI|implement Web crawling|None|
+| Yesterday: |None|implement signup api|implement signup page UI| implement data pipeline |None|
 | Today:     |implement profile page UI|implement login api|implement signup page UI|configure db to save the collected data|MVVM model setup|
 | Blockers:  |None|None|None|None|None|
 

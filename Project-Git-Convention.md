@@ -10,7 +10,7 @@
 
 # Branch convention
 ### `scope/type/issue`
-> frontend/feature/14
+> frontend/feat/14
 
 ## type 
 ### feat

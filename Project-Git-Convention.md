@@ -9,8 +9,8 @@
 > feat(backend) #3 : add refresh token endpoint
 
 # Branch convention
-### `scope/type/issue`
-> frontend/feat/14
+### `scope/type/issue#-detail`
+> fe/feat/14-feed-screen
 
 ## type 
 ### feat

@@ -221,9 +221,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |implement low-level component |make TA meeting ppt | implement auth viewmodel |None |implement navigation routing & feed components |
+| Today:     |implement low-level component |debug cicd |implement personal info ui |make TA meeting ppt |implement homescreen & homeviewmodel |
+| Blockers:  |None |None |None |None |None |
 
 ## 2025-10-17
 - (10:45 - 11:00)  

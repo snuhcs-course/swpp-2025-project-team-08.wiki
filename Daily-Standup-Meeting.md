@@ -212,16 +212,16 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: | none | implement User feature | modify wireframe for error handling | none | implement navigation flow |
+| Today:     | implement low-level component | make TA meeting ppt | implement auth viewmodel | implement data pipeline | implement auto-auth navigation flow |
+| Blockers:  | none | none | none | none | none |
 
 ## 2025-10-16
 - (10:45 - 11:00)  
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: |implement low-level component |make TA meeting ppt | implement auth viewmodel |None |implement navigation routing & feed components |
+| Yesterday: |implement low-level component |make TA meeting ppt | implement auth viewmodel | implement data pipeline |implement navigation routing & feed components |
 | Today:     |implement low-level component |debug cicd |implement personal info ui |make TA meeting ppt |implement homescreen & homeviewmodel |
 | Blockers:  |None |None |None |None |None |
 

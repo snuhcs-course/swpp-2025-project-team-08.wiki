@@ -230,9 +230,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |implement low-level component|debug cicd|try to connect api|make TA meeting ppt|implement feedscreen|
+| Today:     |implement profile page|implement profile api|None|None|implement homescreen & homeviewmodel|
+| Blockers:  |None|None|None|None|None|
 
 ## 2025-10-18
 - (10:45 - 11:00)  

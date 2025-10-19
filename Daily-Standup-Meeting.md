@@ -239,9 +239,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |None|implement profile api|None|make TA meeting ppt|None|
+| Today:     |implement profile page|searching recommandation algorothms|handle error at auth|Update DB diagram|implement homescreen & homeviewmodel|
+| Blockers:  |None|None|None|None|None|
 
 ## 2025-10-19
 - (10:45 - 11:00)  

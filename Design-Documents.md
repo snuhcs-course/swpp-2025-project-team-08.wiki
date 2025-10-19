@@ -31,7 +31,8 @@ The core database architecture centers on two independent data resources: Users 
 ### 2.2.3. DB Model
 **DB Schema**
 
-<img style="max-width: 100%; height: auto;" alt="er_diagram" src="https://github.com/user-attachments/assets/e6d5739b-a02a-463d-9a7e-7aaef85df6bc" />
+<img width="1291" height="824" alt="ITDA-2" src="https://github.com/user-attachments/assets/f3f3cf00-903a-4815-94ab-96eb590cd327" />
+
 
 
 # 3. Testing Plan

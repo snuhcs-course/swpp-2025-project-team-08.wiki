@@ -5,6 +5,7 @@
 | 1.0.0   | 23 Sep 2025 | First Draft |
 | 1.1.0   | 04 Oct 2025 | Fill the basic requirements & specs of the project            |
 | 1.1.1   | 05 Oct 2025 | Add details and complete the low-fidelity docs |
+| 1.1.2   | 19 Oct 2025 | Add detail metrics and values to Non-functional Requirements & Add more error handling cases to User Interface Requirements |
 
 # 2. Project Abstract
 

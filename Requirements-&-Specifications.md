@@ -135,12 +135,13 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
     - And **when** I tap the notification, the app should open directly to the detailed information page for that new policy.
 
 # 6. Non-functional Requirements
-| Requirement | Details |
-|-------------|------------|
-|1.Information Reliability & Accuracy|The system must guarantee the accuracy and timeliness of all policy information. It will implement a regular, automated data verification and synchronization process with official government sources|
-|2.Intuitive and User-Friendly Interface|The system's design will prioritize usability to cater to a wide demographic, including those less familiar with technology. The interface will emulate the intuitive design of popular social media apps like Instagram for the policy feed, and all complex government terminology will be automatically converted by the LLM into simple, easy-to-understand language to enhance readability and user comprehension.|
-|3.Personalization|The core of the service is to provide a truly personalized feed. The system must go beyond simple keyword matching to deeply analyze the user's comprehensive profile, including their gender, age, occupation, and family relationships, to recommend policies that are perfectly suited for the user.|
-|4.Security|As the service handles highly sensitive personal information, security is a critical requirement. All sensitive user data stored across servers will be protected with encryption, while JWT token-based access control will be enforced to safeguard all sensitive API endpoints|
+No. | Requirement | Details with Metric & Target Value
+-- | -- | --
+1 | Information Reliability & Accuracy | Data Synchronization Interval: Policy information must be reflected in the system within $1$ hour of being updated in official government sources.   Data Accuracy: The policy information discrepancy rate must be less than $0.05\%$.
+2 | Intuitive User Interface (Usability) | Key Task Completion Time: Novice users must be able to find and understand a personalized policy within $90$ seconds of installing the app.   LLM Response Latency: The response latency for the LLM-based summarization feature must be under $2$ seconds.
+3 | Personalization Recommendation Accuracy | Application Conversion Rate: The proportion of 'Apply' button clicks relative to policy feed exposures must be $15\%$ or higher.   Top Recommendation Click-Through Rate (CTR): The CTR for the top $5$ recommended policies shown must be $40\%$ or higher.
+4 | Security & Data Protection | As the service handles highly sensitive personal information, security is a critical requirement. All sensitive user data stored across servers will be protected with encryption, while JWT token-based access control will be enforced to safeguard all sensitive API endpoints. $100\%$ of sensitive API calls must pass JWT token validation, with a validation time of $100$ milliseconds or less.
+5 | Performance & Response Speed | Feed Loading Latency: The personalized policy feed must fully load within $1.5$ seconds for $95\%$ of user requests.
 
 # 7. User Interface Requirements
 ### 7.1 잇다 overall interface

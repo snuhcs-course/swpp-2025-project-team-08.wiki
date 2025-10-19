@@ -146,16 +146,19 @@ No. | Requirement | Details with Metric & Target Value
 
 # 7. User Interface Requirements
 ### 7.1 잇다 overall interface
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/b668fa40-d0eb-4c47-8f8e-107d461a38fb" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/13c83011-ffd3-486b-91d4-1213828b8e93" />
+
 ### 7.2 Error handling at auth
-- Login 
-<img style="max-width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/e96b171d-78cb-4961-9c22-61522e8ad613" />
 
-- Reset Password
-<img style="max-width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/d8825d9f-0717-4bd8-88b8-2a7a34638cac" />
+#### 7.2.1 Login
+<img src="https://github.com/user-attachments/assets/e96b171d-78cb-4961-9c22-61522e8ad613" width="720" />
 
-- SignUp
-<img style="max-width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/34b32b5e-1529-40a1-8a19-c7ab46516ec2" />
+#### 7.2.2 Reset Password
+<img src="https://github.com/user-attachments/assets/d8825d9f-0717-4bd8-88b8-2a7a34638cac" width="520" />
+
+#### 7.2.3 SignUp
+<img src="https://github.com/user-attachments/assets/34b32b5e-1529-40a1-8a19-c7ab46516ec2" width="520" />
+
 
 
 [proto link](

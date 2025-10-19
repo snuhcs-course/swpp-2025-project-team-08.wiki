@@ -4,6 +4,7 @@
 | 1.0.0   | 03 Oct 2025 | First Draft |
 | 1.1.0   | 04 Oct 2025 | Fill the basic design documents  |
 | 1.1.1   | 05 Oct 2025 | Add Pictures and details         |
+| 2.1.0   | 19 Oct 2025 | Fix Backend Class Diagram/DB Model|
 
 # 2. System Design
 ## 2.1. System Architecture
@@ -26,7 +27,8 @@ The frontend class diagram consists of mainly three kind of classes.
 ### 2.2.2. Backend Class Diagram
 The core database architecture centers on two independent data resources: Users and Programs. The Users entity serves as the singular source for all eligibility data, encompassing demographic and economic factors like age, address, and household income. The Programs entity functions as the repository for all crawlable policy information, detailing the title, administering department, content, and applicable application dates. Crucially, these two main tables are currently unlinked. The system relies on an external matching service to correlate a User's attributes with the qualification criteria extracted from the Program's content to generate personalized recommendations.
 
-<img style="max-width: 100%; height: auto;" alt="backend_class_diagram" src="https://github.com/user-attachments/assets/dfd03e94-aa70-4448-b118-4c3dfd0d579d" />
+<img style="max-width: 100%; height: auto;" alt="제목 없는 다이어그램 drawio (1)" src="https://github.com/user-attachments/assets/2fa539e9-6afb-43f7-bb1c-88cdbbf4fa19" />
+
 
 ### 2.2.3. DB Model
 **DB Schema**

@@ -147,6 +147,16 @@ No. | Requirement | Details with Metric & Target Value
 # 7. User Interface Requirements
 ### 7.1 잇다 overall interface
 <img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/b668fa40-d0eb-4c47-8f8e-107d461a38fb" />
+### 7.2 Error handling at auth
+- Login 
+<img style="max-width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/e96b171d-78cb-4961-9c22-61522e8ad613" />
+
+- Reset Password
+<img style="max-width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/d8825d9f-0717-4bd8-88b8-2a7a34638cac" />
+
+- SignUp
+<img style="max-width: 70%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/34b32b5e-1529-40a1-8a19-c7ab46516ec2" />
+
 
 [proto link](
 https://www.figma.com/proto/0VnjG6uwgqlo9pvtwLUAZw/%EC%9E%87%EB%8B%A4---SWPP-Team-08?node-id=68-2805&p=f&t=BSIXPTbvcN20Uthf-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)

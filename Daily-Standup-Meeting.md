@@ -248,9 +248,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |design profile pages|searching recommandation algorothms|finish authflow init|Update DB diagram|None|
+| Today:     |design profile pages|update docs|implement Forgot Password feature|Update Wiki for data pipeline|implement HomeView & HomeScreen|
+| Blockers:  |None|None|None|None|None|
 
 ## 2025-10-20
 - (10:45 - 11:00)  

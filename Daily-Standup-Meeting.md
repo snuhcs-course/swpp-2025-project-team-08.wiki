@@ -257,16 +257,16 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: | Design profile pages | modify be class diagram | modify wireframe | None | modify req&spec |
+| Today:     | Design notification pages | None | None | None | Implement Homeviewmodel |
+| Blockers:  | None | None | None | None | None|
 
 ## 2025-10-21
 - (10:45 - 11:00)  
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: |None | None|None |None |None |
+| Yesterday: |None | None|None |None | Implement Homeviewmodel |
 | Today:     |None | None| None| None| Implement HomeViewModel|
 | Blockers:  |None |None |None |None |None |
 

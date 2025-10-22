@@ -266,9 +266,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |None | None|None |None |None |
+| Today:     |None | None| None| None| Implement HomeViewModel|
+| Blockers:  |None |None |None |None |None |
 
 ## 2025-10-22
 - (10:45 - 11:00)  

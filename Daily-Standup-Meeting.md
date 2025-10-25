@@ -293,8 +293,8 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | |fix user table|implement error handling|search recommendation algorithms|check errors|
-| Today:     | |implement search|implement error handling|change google cloud sql configuration|implement loading|
+| Yesterday: |making TA presentation|fix user table|implement error handling|search recommendation algorithms|check errors|
+| Today:     | implement profile pages|implement search|implement error handling|change google cloud sql configuration|implement loading|
 | Blockers:  |None|None|None|None|None|
 
 ## 2025-10-25

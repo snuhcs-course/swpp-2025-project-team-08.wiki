@@ -311,9 +311,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |Making midterm presentation |None |implement error handling of auth |None | None|
+| Today:     |Making midterm presentation |fix age column |implement error handling of auth | |Implement loading |
+| Blockers:  |None |None |None |None |None |
 
 ## 2025-10-27
 - (10:45 - 11:00)  

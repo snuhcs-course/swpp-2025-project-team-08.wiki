@@ -312,7 +312,7 @@
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
 | Yesterday: |Making midterm presentation |None |implement error handling of auth |None | None|
-| Today:     |Making midterm presentation |fix age column |implement error handling of auth | |Implement loading |
+| Today:     |Making midterm presentation |fix age column |implement error handling of auth |help making midterm presentation |Implement loading |
 | Blockers:  |None |None |None |None |None |
 
 ## 2025-10-27

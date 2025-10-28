@@ -320,9 +320,9 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |None|fix age column|None|help making midterm|prepare midterm|
+| Today:     |None|implement keyword searching|None|None|implement loading|
+| Blockers:  |None|None|None|None|None|
 
 ## 2025-10-28
 - (10:45 - 11:00)  

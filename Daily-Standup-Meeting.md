@@ -356,6 +356,6 @@
 
 |  Category  |류선재| 박원석| 윤시헌 | 이승엽| 이재민|
 |:----------:|:-------:|:-------:|:----------:|:-------:|:-------:|
-| Yesterday: | | | | | |
-| Today:     | | | | | |
-| Blockers:  | | | | | |
+| Yesterday: |None |implement search |implement testing at auth |update loaders |discussion about service scope |
+| Today:     |reviewing iter 3 | implement vectordb | implement testing at auth|update loaders |  implement loading|
+| Blockers:  |None|None|None|None|None|

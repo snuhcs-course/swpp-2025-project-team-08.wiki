@@ -5,6 +5,7 @@
 | 1.1.0   | 04 Oct 2025 | Fill the basic design documents  |
 | 1.1.1   | 05 Oct 2025 | Add Pictures and details         |
 | 2.1.0   | 19 Oct 2025 | Fix Backend Class Diagram/DB Model|
+| 3.1.0   | 02 Nov 2025 | Fix Testing Plan |
 
 # 2. System Design
 ## 2.1. System Architecture

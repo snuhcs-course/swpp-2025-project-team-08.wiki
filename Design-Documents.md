@@ -61,6 +61,10 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 - The objective is to validate that each software unit performs as designed and that different modules work correctly together, particularly the data flow between the UI layer and the backend.
 
+- Who: The coder responsible for each feature/page writes its tests. Frontend test code is reviewed by the frontend team, and backend test code is reviewed by the backend team.
+
+- When: Run the full test suite locally before every commit.
+
 | Target                       | Framework & Tools        | Objective & Scope                                                                                                                                                                                                                                                                                                                     | Coverage Goal                                                      |
 |--|------|------|------------|
 | Frontend (Android App)       | JUnit 4, MockK, Espresso | To validate the business logic within the ViewModel layer. Integration tests will verify the crucial interactions between ViewModels and the Repository, ensuring correct API communication and robust data flow throughout the app. Scope includes visibility, operations, and contents of UI elements like buttons and text fields. | >85% (Focus on critical ViewModel logic and data flow)              |

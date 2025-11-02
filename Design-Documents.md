@@ -6,11 +6,14 @@
 | 1.1.1   | 05 Oct 2025 | Add Pictures and details         |
 | 2.1.0   | 19 Oct 2025 | Fix Backend Class Diagram/DB Model|
 | 3.1.0   | 02 Nov 2025 | Fix Testing Plan |
+| 3.1.1   | 02 Nov 2025 | Update System Architecture |
+
 
 # 2. System Design
 ## 2.1. System Architecture
 
-<img width="100%" height="auto" alt="Screenshot 2025-10-05 at 3 15 47 PM" src="https://github.com/user-attachments/assets/5d647e47-dc72-4fd2-90f1-44fbbeb215c5" />
+<img width="100%" height="auto" alt="Screenshot 2025-10-05 at 3 15 47 PM" src="https://github.com/user-attachments/assets/27bdbcb9-41bb-445b-9f8d-113bf905575b" />
+
 
 ## 2.2. Class Diagrams and Data Models
 ### 2.2.1. Android Class Diagram

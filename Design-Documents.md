@@ -71,10 +71,12 @@ The core database architecture centers on two independent data resources: Users 
 
 - Frontend
 | Test Type | Scope | Result | Description|
+|:-------:|:-----------:|:-----------:|:-----------:|
 | Unit Test | | | |
 |Integration Test | | | |
 
 - Backend
 | Test Type | Scope | Result | Description|
+|:-------:|:-----------:|:-----------:|:-----------:|
 | Unit Test | | | |
 |Integration Test | | | |

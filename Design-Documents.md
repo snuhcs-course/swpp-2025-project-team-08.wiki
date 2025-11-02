@@ -5,8 +5,8 @@
 | 1.1.0   | 04 Oct 2025 | Fill the basic design documents  |
 | 1.1.1   | 05 Oct 2025 | Add Pictures and details         |
 | 2.1.0   | 19 Oct 2025 | Fix Backend Class Diagram/DB Model|
-| 3.1.0   | 02 Nov 2025 | Fix Testing Plan |
-| 3.1.1   | 02 Nov 2025 | Update System Architecture |
+| 3.1.0   | 02 Nov 2025 | Fix Testing Plan, Update System Architecture, Add Data Pipeline Class Diagram |
+
 
 
 # 2. System Design
@@ -33,12 +33,25 @@ The core database architecture centers on two independent data resources: Users 
 
 <img style="max-width: 100%; height: auto;" alt="제목 없는 다이어그램 drawio (1)" src="https://github.com/user-attachments/assets/2fa539e9-6afb-43f7-bb1c-88cdbbf4fa19" />
 
+### 2.2.3. Data Pipeline Class Diagram
 
-### 2.2.3. DB Model
+<img style="max-width: 100%; height: auto;" alt="Data Pipeline Diagram drawio-2" src="https://github.com/user-attachments/assets/f070ceec-27cb-492b-9e9d-d138133acba9" />
+
+The data pipeline class diagram consists of mainly three kind of classes.
+
+- Loader: Fetches raw data (HTML/JSON) from government websites and APIs.
+
+- Vectorizer: Converts content into embedding vectors.
+
+- PostgresManager: Saves data to the PostgreSQL database.
+
+
+
+
+### 2.2.4. DB Model
 **DB Schema**
 
 <img style="max-width: 100%; height: auto;" alt="ITDA-2" src="https://github.com/user-attachments/assets/f3f3cf00-903a-4815-94ab-96eb590cd327" />
-
 
 
 # 3. Testing Plan
@@ -73,12 +86,12 @@ The core database architecture centers on two independent data resources: Users 
 
 | Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
 |--|------|------|------------|
-|    Unit Test    | Screen-specific ViewModels: state reducers, input validation, mapping/parsing, side-effect triggers, error/loading states, navigation intents. | . | We unit-test by decomposing each screen’s ViewModel into granular responsibilities and verifying each behavior with mocked repositories and coroutine test utilities. |
+|    Unit Test    | o | . | )              |
 | Integration Test | k | .                                                                                                                                                                        | . |
 
 - Backend
 
 | Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
 |--|------|------|------------|
-|    Unit Test    |  |  | )              |
-| Integration Test |  |                                                                                                                               |  |
+|    Unit Test    | o | . | )              |
+| Integration Test | k | .                                                                                                                                                                        | . |

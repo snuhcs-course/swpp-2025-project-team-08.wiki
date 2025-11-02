@@ -86,12 +86,12 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 | Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
 |--|------|------|------------|
-|    Unit Test    | o | . | )              |
-| Integration Test | k | .                                                                                                                                                                        | . |
+|    Unit Test    | Screen-specific ViewModels: state reducers, input validation, mapping/parsing, side-effect triggers, error/loading states, navigation intents. |  | We unit-test by decomposing each screen’s ViewModel into granular responsibilities and verifying each behavior with mocked repositories and coroutine test utilities.             |
+| Integration Test | Verify ViewModel↔Repository interactions, correct API mapping and error propagation, state→UI rendering, navigation intents, and caching/retry behavior. |                                                                                                                                                                         | Run with real/fake repositories and mocked network cases (success/failure/latency) to assert UiState transitions, UI behavior, side effects, and navigation outcomes. |
 
 - Backend
 
 | Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
 |--|------|------|------------|
-|    Unit Test    | o | . | )              |
-| Integration Test | k | .                                                                                                                                                                        | . |
+|    Unit Test    | Validate end-to-end views.py endpoints including auth/permissions, ORM transactions, external integrations, serialization, and error handling. |  |               |
+| Integration Test |  |                                                                                                                                                                         | Use a test client with a test DB and stubbed external systems to assert HTTP responses, schemas, and persistent state changes. |

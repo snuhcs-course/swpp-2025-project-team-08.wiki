@@ -63,12 +63,14 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 - Who: The coder responsible for each feature/page writes its tests. Frontend test code is reviewed by the frontend team, and backend test code is reviewed by the backend team.
 
-- When: Run the full test suite locally before every commit.
+- When:
+  - Frontend: Run the full test suite locally before every commit.
+  - Backend: Run at ci for every push/pr.
 
 | Target                       | Framework & Tools        | Objective & Scope                                                                                                                                                                                                                                                                                                                     | Coverage Goal                                                      |
 |--|------|------|------------|
 | Frontend (Android App)       | JUnit 4, MockK, Espresso | To validate the business logic within the ViewModel layer. Integration tests will verify the crucial interactions between ViewModels and the Repository, ensuring correct API communication and robust data flow throughout the app. Scope includes visibility, operations, and contents of UI elements like buttons and text fields. | >85% (Focus on critical ViewModel logic and data flow)              |
-| Backend (Spring Boot/Python) | Django's test framework | To validate API calls and the core logic within the server's control and data layers. Emphasis is placed on testing the logic in views.py and models.py files.                                                                                                                                                                        | > 85% of important code, excluding auto-generated migration files. |
+| Backend (Spring Boot/Kotlin) | To validate API endpoints and the core business logic within the Service layer. Integration tests will verify authentication, profile management, and essential data operations, ensuring secure and reliable service delivery.                                                                                                                                                                        | >80% (Focus on critical authentication, profile logic, and all service layer transactions.) |
 
 
 ### 3.2 Acceptance Testing
@@ -95,7 +97,9 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 - Backend
 
-| Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
-|--|------|------|------------|
-|    Unit Test    |  |  |               |
-| Integration Test | Validate end-to-end views.py endpoints including auth/permissions, ORM transactions, external integrations, serialization, and error handling. |                                                                                                                                                                         | Use a test client with a test DB and stubbed external systems to assert HTTP responses, schemas, and persistent state changes. |
+| Test Type   | Scope | Description       |
+|--|--------|------------|
+|    Unit Test    | Service Layer Logic (e.g., Password hashing/verification, User creation/update, Custom validation logic) | Verify individual service methods using mocked repository/external components to isolate and test specific business rules and exceptions (SignUpEmailConflictException, LogInInvalidPasswordException, etc.). |
+| Integration Test | Controller/API Endpoints (Authentication, Profile: /api/v1/auth/signup, /api/v1/my-profile, etc.) | Use MockMvc with a test database (@ActiveProfiles("test")) to simulate end-to-end HTTP requests. Assert correct HTTP status codes (200 OK, 400 Bad Request, 409 Conflict, etc.), response schema, and persistent state changes (user creation, profile update). |
+  - Backend Test Result(11/02) <img style="max-width: 100%; height: auto;" alt="coverage" src="https://github.com/user-attachments/assets/07b91296-ecad-43a5-89b1-b9811ad1f4ff" />
+

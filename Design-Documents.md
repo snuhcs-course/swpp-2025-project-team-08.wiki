@@ -50,8 +50,8 @@ The core database architecture centers on two independent data resources: Users 
 
 | Target                       | Framework & Tools        | Objective & Scope                                                                                                                                                                                                                                                                                                                     | Coverage Goal                                                      |
 |--|------|------|------------|
-| Frontend (Android App)       | JUnit 4, MockK, Espresso | To validate the business logic within the ViewModel layer. Integration tests will verify the crucial interactions between ViewModels and the Repository, ensuring correct API communication and robust data flow throughout the app. Scope includes visibility, operations, and contents of UI elements like buttons and text fields. | N/A (Focus on critical ViewModel logic and data flow)              |
-| Backend (Spring Boot/Python) | Django's test framework  | To validate API calls and the core logic within the server's control and data layers. Emphasis is placed on testing the logic in views.py and models.py files.                                                                                                                                                                        | > 80% of important code, excluding auto-generated migration files. |
+| Frontend (Android App)       | JUnit 4, MockK, Espresso | To validate the business logic within the ViewModel layer. Integration tests will verify the crucial interactions between ViewModels and the Repository, ensuring correct API communication and robust data flow throughout the app. Scope includes visibility, operations, and contents of UI elements like buttons and text fields. | >85% (Focus on critical ViewModel logic and data flow)              |
+| Backend (Spring Boot/Python) | Django's test framework | To validate API calls and the core logic within the server's control and data layers. Emphasis is placed on testing the logic in views.py and models.py files.                                                                                                                                                                        | > 80% of important code, excluding auto-generated migration files. |
 
 
 ### 3.2 Acceptance Testing
@@ -65,3 +65,16 @@ The core database architecture centers on two independent data resources: Users 
 | Policy Recommendation        | Display of a personalized and categorized feed based on the user's comprehensive profile. Validation of navigation to the detailed policy page and the ability to bookmark policies.                         |
 | Policy Search                | Successful search initiation via keyword, presentation of structured results (title, summary, tags), navigation to the detail page, and maintaining the previous search results upon returning.              |
 | Notification                 | Timely receipt of push notifications for new matching policies or approaching application deadlines, and direct navigation to the policy detail page upon tapping the notification.                          |
+
+
+### 3.3 Testing Result
+
+- Frontend
+| Test Type | Scope | Result | Description|
+| Unit Test | | | |
+|Integration Test | | | |
+
+- Backend
+| Test Type | Scope | Result | Description|
+| Unit Test | | | |
+|Integration Test | | | |

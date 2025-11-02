@@ -73,12 +73,12 @@ The core database architecture centers on two independent data resources: Users 
 
 | Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
 |--|------|------|------------|
-|    Unit Test    | o | . | )              |
+|    Unit Test    | Screen-specific ViewModels: state reducers, input validation, mapping/parsing, side-effect triggers, error/loading states, navigation intents. | . | We unit-test by decomposing each screen’s ViewModel into granular responsibilities and verifying each behavior with mocked repositories and coroutine test utilities. |
 | Integration Test | k | .                                                                                                                                                                        | . |
 
 - Backend
 
 | Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
 |--|------|------|------------|
-|    Unit Test    | o | . | )              |
-| Integration Test | k | .                                                                                                                                                                        | . |
+|    Unit Test    |  |  | )              |
+| Integration Test |  |                                                                                                                               |  |

@@ -93,5 +93,5 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 | Test Type   | Scope        | Result                                                                                                                                                                                                                                                                                                                    | Description                                                      |
 |--|------|------|------------|
-|    Unit Test    | Validate end-to-end views.py endpoints including auth/permissions, ORM transactions, external integrations, serialization, and error handling. |  |               |
-| Integration Test |  |                                                                                                                                                                         | Use a test client with a test DB and stubbed external systems to assert HTTP responses, schemas, and persistent state changes. |
+|    Unit Test    |  |  |               |
+| Integration Test | Validate end-to-end views.py endpoints including auth/permissions, ORM transactions, external integrations, serialization, and error handling. |                                                                                                                                                                         | Use a test client with a test DB and stubbed external systems to assert HTTP responses, schemas, and persistent state changes. |

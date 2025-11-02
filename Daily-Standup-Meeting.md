@@ -252,6 +252,8 @@
 | Today:     |design profile pages|update docs|implement Forgot Password feature|Update Wiki for data pipeline|implement HomeView & HomeScreen|
 | Blockers:  |None|None|None|None|None|
 
+# Iteration 1
+
 ## 2025-10-20
 - (10:45 - 11:00)  
 

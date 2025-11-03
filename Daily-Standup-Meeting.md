@@ -3,31 +3,31 @@
 <details>
 <summary>📅 2025-09-23 (15:15 – 15:30)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: Task breakdown
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: GitHub Wiki setup
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: Task breakdown
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: Writing user story
@@ -38,31 +38,31 @@
 <details>
 <summary>📅 2025-09-24 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Task breakdown
 * 🔧 Today: List up app features
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: GitHub Wiki setup
 * 🔧 Today: Research recommendation algorithms
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Task breakdown
 * 🔧 Today: Brainstorm app features
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: Searching sites for crawling
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Write user story
 * 🔧 Today: Task listing
@@ -73,31 +73,31 @@
 <details>
 <summary>📅 2025-09-25 (15:15 – 15:30)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: List up app features
 * 🔧 Today: List up app features
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Research recommendation algorithms
 * 🔧 Today: Searching for government open APIs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Brainstorm app features
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Task listing
 * 🔧 Today: Plan iteration 1 schedule
@@ -108,31 +108,31 @@
 <details>
 <summary>📅 2025-09-26 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: List up app features
 * 🔧 Today: List up app tasks
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Search for government open APIs
 * 🔧 Today: DB draft design
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: Plan iteration 1 schedule
@@ -143,31 +143,31 @@
 <details>
 <summary>📅 2025-09-27 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: List up app tasks
 * 🔧 Today: List up app tasks
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: DB draft design
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: Searching sites for crawling
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: Plan iteration 1 schedule
@@ -178,31 +178,31 @@
 <details>
 <summary>📅 2025-09-28 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: List up app tasks
 * 🔧 Today: Make frontend wireframe
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Searching sites for crawling
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: Explore design references
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: Searching sites for crawling
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Plan iteration 1 schedule
 * 🔧 Today: Make frontend wireframe
@@ -213,31 +213,31 @@
 <details>
 <summary>📅 2025-09-29 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Make frontend wireframe
 * 🔧 Today: Make frontend wireframe
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Explore design references
 * 🔧 Today: Created initial wireframes
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: Searching sites for crawling
 * 🔧 Today: Searching sites for crawling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Designed pages & prepared assets
 * 🔧 Today: Make frontend wireframe
@@ -248,31 +248,31 @@
 <details>
 <summary>📅 2025-09-30 (15:15 – 15:30)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Make frontend wireframe
 * 🔧 Today: Design app pages
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Searching sites for crawling
 * 🔧 Today: DB schema design
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Created initial wireframes
 * 🔧 Today: Thinking about the color theme
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: Searching sites for crawling
 * 🔧 Today: API Docs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Make frontend wireframe
 * 🔧 Today: Decide color theme & write class diagram
@@ -283,31 +283,31 @@
 <details>
 <summary>📅 2025-10-01 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Design app pages
 * 🔧 Today: Design app pages
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: DB schema design
 * 🔧 Today: Backend class diagram design
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Thinking about the color theme
 * 🔧 Today: Research government institutions
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: API Docs
 * 🔧 Today: API Docs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: Decide color theme
@@ -318,31 +318,31 @@
 <details>
 <summary>📅 2025-10-02 (15:15 – 15:30)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Design app pages
 * 🔧 Today: Design app pages
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Backend class diagram design
 * 🔧 Today: Iteration 2 schedule planning
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Research government institutions
 * 🔧 Today: Research government institutions
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: API Docs
 * 🔧 Today: API Docs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Decide color theme
 * 🔧 Today: Make frontend class diagram & system architecture
@@ -353,31 +353,31 @@
 <details>
 <summary>📅 2025-10-03 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Design app pages
 * 🔧 Today: Write target customer
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Iteration 2 schedule planning
 * 🔧 Today: Update docs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Research government institutions
 * 🔧 Today: GitHub Wiki – User Interface Requirements
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: API Docs
 * 🔧 Today: System architecture
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Make frontend class diagram & system architecture
 * 🔧 Today: Make frontend class diagram & system architecture
@@ -388,31 +388,31 @@
 <details>
 <summary>📅 2025-10-04 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Write target customer
 * 🔧 Today: Write user story
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Update docs
 * 🔧 Today: Modify backend class diagram
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: Write GitHub Wiki
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: System architecture
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Make frontend class diagram
 * 🔧 Today: Write GitHub Wiki
@@ -423,31 +423,31 @@
 <details>
 <summary>📅 2025-10-05 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Write user story
 * 🔧 Today: Complement user story
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Modify class diagram
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Write GitHub Wiki
 * 🔧 Today: Add error page on wireframe
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: System architecture
 * 🔧 Today: GitHub Wiki – Non Functional Requirements
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Write GitHub Wiki
 * 🔧 Today: Finalizing Iteration 1
@@ -460,31 +460,31 @@
 <details>
 <summary>📅 2025-10-06 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Complement User Story
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: modify be class diagram
 * 🔧 Today: modify iter2 schedule
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: Add error page on wireframe
 * 🔧 Today: research about Jetpack compose
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: Github wiki - Non functional
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: finalizing iteration 1
 * 🔧 Today: implement mainviewmodel
@@ -495,31 +495,31 @@
 <details>
 <summary>📅 2025-10-07 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: Research about Jetpack
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: Add additional schedule
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: Research about Jetpack compose
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement data pipeline
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: Implement Mainviewmodel
@@ -530,31 +530,31 @@
 <details>
 <summary>📅 2025-10-08 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: Research about Jetpack
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Add additional schedule
 * 🔧 Today: Backend repo setup
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: do codelabs of jetpack compose-basics
 * 🔧 Today: implement login page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement data pipeline
 * 🔧 Today: implement data pipeline
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement mainviewmodel
@@ -565,31 +565,31 @@
 <details>
 <summary>📅 2025-10-09 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Research about Jetpack
 * 🔧 Today: Research about Langchain
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: Backend repo setup
 * 🔧 Today: GCP setting
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement login page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement data pipeline
 * 🔧 Today: implement data pipeline
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: MVVM model setup
@@ -600,31 +600,31 @@
 <details>
 <summary>📅 2025-10-10 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: research about langchain
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: GCP setup
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement login page UI
 * 🔧 Today: implement login page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement data pipeline
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: MVVM model setup
@@ -635,31 +635,31 @@
 <details>
 <summary>📅 2025-10-11 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement profile page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: GCP setup
 * 🔧 Today: implement signup api
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement login page UI
 * 🔧 Today: implement signup page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement data pipeline
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: MVVM model setup
@@ -670,31 +670,31 @@
 <details>
 <summary>📅 2025-10-12 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement profile page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement signup api
 * 🔧 Today: implement login api
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement signup page UI
 * 🔧 Today: implement signup page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement data pipeline
 * 🔧 Today: configure db to save the collected data
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: MVVM model setup
@@ -705,31 +705,31 @@
 <details>
 <summary>📅 2025-10-13 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: research about MVVM model
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: make cicd file
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement signup page UI
 * 🔧 Today: implement auth viewmodel
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: configure db to save the collected data
 * 🔧 Today: configure db to save the collected data
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: MVVM model setup
@@ -740,31 +740,31 @@
 <details>
 <summary>📅 2025-10-14 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: research MVVM model
 * 🔧 Today: implement profile page UI
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: make cicd file
 * 🔧 Today: implement User feature
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: deal with directory files
 * 🔧 Today: implement auth viewmodel
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: configure db to save the collected data
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: reconstruct directory files
 * 🔧 Today: view navigation flow setup
@@ -775,31 +775,31 @@
 <details>
 <summary>📅 2025-10-15 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: none
 * 🔧 Today: implement low-level component
 * ⚠️ Blockers: none
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement User feature
 * 🔧 Today: make TA meeting ppt
 * ⚠️ Blockers: none
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: modify wireframe for error handling
 * 🔧 Today: implement auth viewmodel
 * ⚠️ Blockers: none
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: none
 * 🔧 Today: implement data pipeline
 * ⚠️ Blockers: none
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: implement navigation flow
 * 🔧 Today: implement auto-auth navigation flow
@@ -810,31 +810,31 @@
 <details>
 <summary>📅 2025-10-16 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: implement low-level component
 * 🔧 Today: implement low-level component
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: make TA meeting ppt
 * 🔧 Today: debug cicd
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement auth viewmodel
 * 🔧 Today: implement personal info ui
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement data pipeline
 * 🔧 Today: make TA meeting ppt
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: implement navigation routing & feed components
 * 🔧 Today: implement homescreen & homeviewmodel
@@ -845,31 +845,31 @@
 <details>
 <summary>📅 2025-10-17 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: implement low-level component
 * 🔧 Today: implement profile page
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: debug cicd
 * 🔧 Today: implement profile api
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: try to connect api
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: make TA meeting ppt
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: implement feedscreen
 * 🔧 Today: implement homescreen & homeviewmodel
@@ -880,31 +880,31 @@
 <details>
 <summary>📅 2025-10-18 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement profile page
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement profile api
 * 🔧 Today: searching recommandation algorothms
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: handle error at auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: make TA meeting ppt
 * 🔧 Today: Update DB diagram
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement homescreen & homeviewmodel
@@ -915,31 +915,31 @@
 <details>
 <summary>📅 2025-10-19 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: design profile pages
 * 🔧 Today: design profile pages
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: searching recommandation algorothms
 * 🔧 Today: update docs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: finish authflow init
 * 🔧 Today: implement Forgot Password feature
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: Update DB diagram
 * 🔧 Today: Update Wiki for data pipeline
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement HomeView & HomeScreen
@@ -952,31 +952,31 @@
 <details>
 <summary>📅 2025-10-20 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Design profile pages
 * 🔧 Today: Design notification pages
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: modify be class diagram
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: modify wireframe
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: modify req&spec
 * 🔧 Today: Implement Homeviewmodel
@@ -987,31 +987,31 @@
 <details>
 <summary>📅 2025-10-21 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: Implement Homeviewmodel
 * 🔧 Today: Implement HomeViewModel
@@ -1022,31 +1022,31 @@
 <details>
 <summary>📅 2025-10-22 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement notification page
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement error messages
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement search screen
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement new loader
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement Homeviewmodel
@@ -1057,31 +1057,31 @@
 <details>
 <summary>📅 2025-10-23 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: implement profile pages
 * 🔧 Today: making TA meeting template
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement error messages
 * 🔧 Today: fix user table for program
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement error handling
 * ⚠️ Blockers: dependency of api
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement new loader
 * 🔧 Today: search recommendation algorithms
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: implement homeviewmodel & resolve merge conflict
 * 🔧 Today: implement loading case
@@ -1092,31 +1092,31 @@
 <details>
 <summary>📅 2025-10-24 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: making TA presentation
 * 🔧 Today: implement profile pages
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: fix user table
 * 🔧 Today: implement search
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement error handling
 * 🔧 Today: implement error handling
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: search recommendation algorithms
 * 🔧 Today: change google cloud sql configuration
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: check errors
 * 🔧 Today: implement loading
@@ -1127,31 +1127,31 @@
 <details>
 <summary>📅 2025-10-25 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: Making midterm presentation
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement matching
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: fix birthdate function
 * 🔧 Today: implement error handling of auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: change google cloud sql configuration
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement loading
@@ -1162,31 +1162,31 @@
 <details>
 <summary>📅 2025-10-26 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: Making midterm presentation
 * 🔧 Today: Making midterm presentation
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: fix age column
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement error handling of auth
 * 🔧 Today: implement error handling of auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: help making midterm presentation
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: Implement loading
@@ -1197,31 +1197,31 @@
 <details>
 <summary>📅 2025-10-27 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: fix age column
 * 🔧 Today: implement keyword searching
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: help making midterm
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: prepare midterm
 * 🔧 Today: implement loading
@@ -1232,31 +1232,31 @@
 <details>
 <summary>📅 2025-10-28 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: preparing midterm presentation
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement testing at auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement testing at auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: design recommendation algorithms
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement loading
@@ -1267,31 +1267,31 @@
 <details>
 <summary>📅 2025-10-29 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: preparing midterm presentation
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement user test
 * 🔧 Today: implement user test
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement testing at auth
 * 🔧 Today: implement testing at auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: design recommendation algorithms
 * 🔧 Today: None
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement loading page
@@ -1302,31 +1302,31 @@
 <details>
 <summary>📅 2025-10-30 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: preparing midterm presentation
 * 🔧 Today: implement profile details
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement user test
 * 🔧 Today: implement notification
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement testing at auth
 * 🔧 Today: implement testing at auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
 * 🔧 Today: update loaders
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: None
 * 🔧 Today: implement loading
@@ -1337,31 +1337,31 @@
 <details>
 <summary>📅 2025-10-31 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: None
 * 🔧 Today: reviewing iter 3
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement search
 * 🔧 Today: implement vectordb
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement testing at auth
 * 🔧 Today: implement testing at auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: update loaders
 * 🔧 Today: update loaders
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: discussion about service scope
 * 🔧 Today: implement loading
@@ -1372,31 +1372,31 @@
 <details>
 <summary>📅 2025-11-01 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: connecting profile api
 * 🔧 Today: implement profile page test
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement vectorDB
 * 🔧 Today: implement vectorDB
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement testing at auth
 * 🔧 Today: modify address input
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: update loaders
 * 🔧 Today: implement program vectorizer
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: implement loading
 * 🔧 Today: intergrate program api
@@ -1407,31 +1407,31 @@
 <details>
 <summary>📅 2025-11-02 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: implement profile unit test
 * 🔧 Today: update docs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: implement vectorDB
 * 🔧 Today: update docs
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement unit testing at auth
 * 🔧 Today: implement integration testing at auth
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement program vectorizer
 * 🔧 Today: implement program recommendation based on vector embedding
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: implement loading
 * 🔧 Today: integrate program api & unit test
@@ -1444,31 +1444,31 @@
 <details>
 <summary>📅 2025-11-03 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday: implement personal info api connecting
 * 🔧 Today: implement dark mode & notification alarm
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday: update test wiki
 * 🔧 Today: implement recommend
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday: implement integration testing at auth
 * 🔧 Today: plan iter 4
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday: implement program recommendation based on vector embedding
 * 🔧 Today: implement program recommendation based on vector embedding
 * ⚠️ Blockers: None
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday: add testing
 * 🔧 Today: feedScreen design
@@ -1479,31 +1479,31 @@
 <details>
 <summary>📅 2025-11-04 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1514,31 +1514,31 @@
 <details>
 <summary>📅 2025-11-05 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1549,31 +1549,31 @@
 <details>
 <summary>📅 2025-11-06 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1584,31 +1584,31 @@
 <details>
 <summary>📅 2025-11-07 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1619,31 +1619,31 @@
 <details>
 <summary>📅 2025-11-08 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1654,31 +1654,31 @@
 <details>
 <summary>📅 2025-11-09 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1689,31 +1689,31 @@
 <details>
 <summary>📅 2025-11-10 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1724,31 +1724,31 @@
 <details>
 <summary>📅 2025-11-11 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1759,31 +1759,31 @@
 <details>
 <summary>📅 2025-11-12 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1794,31 +1794,31 @@
 <details>
 <summary>📅 2025-11-13 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1829,31 +1829,31 @@
 <details>
 <summary>📅 2025-11-14 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1864,31 +1864,31 @@
 <details>
 <summary>📅 2025-11-15 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1899,31 +1899,31 @@
 <details>
 <summary>📅 2025-11-16 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1936,31 +1936,31 @@
 <details>
 <summary>📅 2025-11-17 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -1971,31 +1971,31 @@
 <details>
 <summary>📅 2025-11-18 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2006,31 +2006,31 @@
 <details>
 <summary>📅 2025-11-19 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2041,31 +2041,31 @@
 <details>
 <summary>📅 2025-11-20 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2076,31 +2076,31 @@
 <details>
 <summary>📅 2025-11-21 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2111,31 +2111,31 @@
 <details>
 <summary>📅 2025-11-22 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2146,31 +2146,31 @@
 <details>
 <summary>📅 2025-11-23 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2181,31 +2181,31 @@
 <details>
 <summary>📅 2025-11-24 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2216,31 +2216,31 @@
 <details>
 <summary>📅 2025-11-25 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2251,31 +2251,31 @@
 <details>
 <summary>📅 2025-11-26 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2286,31 +2286,31 @@
 <details>
 <summary>📅 2025-11-27 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2321,31 +2321,31 @@
 <details>
 <summary>📅 2025-11-28 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2356,31 +2356,31 @@
 <details>
 <summary>📅 2025-11-29 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:
@@ -2391,31 +2391,31 @@
 <details>
 <summary>📅 2025-11-30 (10:45 – 11:00)</summary>
 
-#### 🧑‍💻 류선재
+**🧑‍💻 류선재**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 박원석
+**🧑‍💻 박원석**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 윤시헌
+**🧑‍💻 윤시헌**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이승엽
+**🧑‍💻 이승엽**
 
 * ✅ Yesterday:
 * 🔧 Today:
 * ⚠️ Blockers:
 
-#### 🧑‍💻 이재민
+**🧑‍💻 이재민**
 
 * ✅ Yesterday:
 * 🔧 Today:

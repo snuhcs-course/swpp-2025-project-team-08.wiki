@@ -1516,33 +1516,33 @@
 
 **🧑‍💻 류선재**
 
-* :흰색_확인_표시: Yesterday: None
-* :렌치: Today: implement detail announcement page
-* :경고: Blockers: None
+* ✅ Yesterday: None
+* 🔧 Today: implement detail announcement page
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* :흰색_확인_표시: Yesterday: keyword search
-* :렌치: Today: keyword search
-* :경고: Blockers: None
+* ✅ Yesterday: keyword search
+* 🔧 Today: keyword search
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* :흰색_확인_표시: Yesterday: implement integration test at auth
-* :렌치: Today: Modify address input
-* :경고: Blockers: None
+* ✅ Yesterday: implement integration test at auth
+* 🔧 Today: Modify address input
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* :흰색_확인_표시: Yesterday: implement program recommendation based on vector embedding
-* :렌치: Today: update data verification
-* :경고: Blockers: None
+* ✅ Yesterday: implement program recommendation based on vector embedding
+* 🔧 Today: update data verification
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* :흰색_확인_표시: Yesterday: discuss search querying
-* :렌치: Today: Modify feedscreen design
-* :경고: Blockers: Program API completion
+* ✅ Yesterday: discuss search querying
+* 🔧 Today: Modify feedscreen design
+* ⚠️ Blockers: Program API completion
 
 </details>
 

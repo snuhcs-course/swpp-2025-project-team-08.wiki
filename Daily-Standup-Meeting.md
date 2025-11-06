@@ -1551,33 +1551,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement dakrmode
+* 🔧 Today: connecting kakao api for postcode
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: keyword search
+* 🔧 Today: Prepare for HE
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Modify address input, search api calling
+* 🔧 Today: Prepare for HE
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: update data verification
+* 🔧 Today: implement program examples api
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement Program API integration, preference update view
+* 🔧 Today: Maintain design consistency
+* ⚠️ Blockers: None
 
 </details>
 

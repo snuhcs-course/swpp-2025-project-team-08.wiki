@@ -1621,33 +1621,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None
+* 🔧 Today: Fix existing features
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None
+* 🔧 Today: Implement test
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Review for HE
+* 🔧 Today: unit/integration test for auth
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None
+* 🔧 Today: Configure Embedding Server
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None
+* 🔧 Today: Unit / Integration Test for Programs
+* ⚠️ Blockers: None
 
 </details>
 

@@ -1655,35 +1655,35 @@
 <summary>📅 2025-11-09 (10:45 – 11:00)</summary>
 
 **🧑‍💻 류선재**
-
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+ 
+* ✅ Yesterday: complement dark mode
+* 🔧 Today: implement font size
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement test
+* 🔧 Today: implement test
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: refactor search
+* 🔧 Today: refactor auth
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Configure Embedding Server
+* 🔧 Today: Configure Embedding Server 
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
-
+* ✅ Yesterday: None
+* 🔧 Today: Unit / Integration Test for Programs
+* ⚠️ Blockers: None
+ 
 </details>
 
 <details>

@@ -1691,33 +1691,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: implement fontsize variant
+* 🔧 Today: Implement test for profile
+* ⚠️ Blockers: New auth api
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement test for user
+* 🔧 Today: implement test for program
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: refactor auth
+* 🔧 Today: Implement test for auth/search
+* ⚠️ Blockers: New auth api
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Configure Embedding Server
+* 🔧 Today: None
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Fix Preference Slider
+* 🔧 Today: Implement Testing Code
+* ⚠️ Blockers: Bookmark api
 
 </details>
 

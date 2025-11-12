@@ -1761,33 +1761,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: implement test for profile
+* 🔧 Today: implement bookmark page
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement bookmark
+* 🔧 Today: refine design docs
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None
+* 🔧 Today: Implement unit/integration test for search
+* ⚠️ Blockers: Prevent overlapping work
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Deploy Embedding Server
+* 🔧 Today: None
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Fix Home&Feed screenUX
+* 🔧 Today: Implement unit/integtation test for program
+* ⚠️ Blockers: None
 
 </details>
 

@@ -1726,33 +1726,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None
+* 🔧 Today: Implement test for profile
+* ⚠️ Blockers: Merge conflict
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement test for program
+* 🔧 Today: implement bookmark
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement unit/integtation test for auth
+* 🔧 Today: Implement unit/integtation test for search
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Configure Embedding Server
+* 🔧 Today: Deploy Embedding Server
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Fix preference update page UX
+* 🔧 Today: Implement unit/integtation test for program
+* ⚠️ Blockers: Bookmark Api
 
 </details>
 

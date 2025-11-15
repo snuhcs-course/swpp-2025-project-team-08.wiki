@@ -6,6 +6,7 @@
 | 1.1.0   | 04 Oct 2025 | Fill the basic requirements & specs of the project            |
 | 1.1.1   | 05 Oct 2025 | Add details and complete the low-fidelity docs |
 | 1.1.2   | 19 Oct 2025 | Add detail metrics and values to Non-functional Requirements &<br> Add more error handling cases to User Interface Requirements |
+| 1.1.3   | 15 Nov 2025 | Delete user story about deprecated old plan |
 
 # 2. Project Abstract
 
@@ -121,19 +122,6 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
     - And **When** I click back button
     - **Then** I return to the search results page with my previous keyword and results remained visible for continued browsing
 
-### **5.1.5 Notification**
-
-- **User Story**
-
-  - As a user who doesn't want to miss important policies, I can receive notifications when new policies relevant to me are registered or when an application period is approaching, so that I can receive benefits in a timely manner without missing the deadline.
-
-- **Acceptance Criteria**
-
-  - **Scenario: Receive a notification for a new personalized policy and approaching deadlines**
-    - **Given** I have completed my user profile and have notifications enabled in the app settings.
-    - **When** a new policy matching my profile criteria is added to the system or its due date is approaching
-    - **Then** I should receive a push notification on my device that includes the policy's title.
-    - And **when** I tap the notification, the app should open directly to the detailed information page for that new policy.
 
 # 6. Non-functional Requirements
 No. | Requirement | Details with Metric & Target Value

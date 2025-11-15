@@ -1831,33 +1831,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement Unit test for profile
+* 🔧 Today: Merge User/Auth Repository
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None
+* 🔧 Today: Implement like/unlike
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Check Design Pattern
+* 🔧 Today: Error handling about token
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Research Recommendation methods
+* 🔧 Today: Design Recommendation methods
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement test & onboarding page
+* 🔧 Today: implement bookmark feature
+* ⚠️ Blockers: None
 
 </details>
 

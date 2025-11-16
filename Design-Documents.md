@@ -76,15 +76,22 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 ### 3.2 Acceptance Testing
 
-- Acceptance testing will use the defined User Stories and Acceptance Criteria to confirm that the system meets the functional requirements from a user perspective.
+The following 5 user stories have been selected for User Acceptance Testing (UAT). These user stories are defined in detail in our [Requirements & Specifications](https://github.com/snuhcs-course/swpp-2025-project-team-08/wiki/Requirements-&-Specifications#51-user-stories) document and will not be modified after Iteration 3.
 
-| Functional Area (User Story) | Key Criteria to Validate                                                                                                                                                                                     |
-|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Authentication               | Secure registration and login, automatic session management (JWT), and the process for recovering forgotten credentials.                                                                                     |
-| User Profile                 | Enforcing required initial profile completion, successful viewing and editing of personal information (e.g., age, income, occupation), and the effective exclusion of policies based on designated keywords. |
-| Policy Recommendation        | Display of a personalized and categorized feed based on the user's comprehensive profile. Validation of navigation to the detailed policy page and the ability to bookmark policies.                         |
-| Policy Search                | Successful search initiation via keyword, presentation of structured results (title, summary, tags), navigation to the detail page, and maintaining the previous search results upon returning.              |
-| Notification                 | Timely receipt of push notifications for new matching policies or approaching application deadlines, and direct navigation to the policy detail page upon tapping the notification.                          |
+**Selected User Stories for UAT:**
+
+1. User Story 5.1.1: Registration and Onboarding
+    - New users can easily complete the entire onboarding process from sign-up to automatic login. The process includes account creation, entering personal information (name, birth date, gender, address, marital status, education level, household size, income, employment status), completing a preference survey where users select tags relevant to their situation (such as living alone, dementia, diabetes, basic livelihood recipient), and going through an interactive onboarding tutorial that teaches app usage. Upon completion, users are automatically logged in and navigated to the main page where they can immediately access personalized policy recommendations.
+2. User Story 5.1.2: Personalized Policy Recommendation
+    - Users can view a personalized feed of welfare policies tailored to their profile on the main page. The system displays recommended policies based on the user's personal information and preferences. Users can browse policies across multiple categories including All, Poverty Relief, Health/Medical, Care/Nursing, Dementia-related, Employment/Jobs, Social/Leisure Activities, Housing Support, and Other. By selecting different categories, users can filter the policy feed to focus on specific areas of interest, enabling them to quickly find relevant benefits.
+3. User Story 5.1.3: Policy Details and AI Summary
+    - When users tap on a policy card from the feed, they are taken to a detailed policy page that presents information in an accessible format. The page features an AI-generated core summary at the top that distills complex policy documents into easy-to-understand key points, specifically designed for elderly users who may struggle with administrative terminology. Below the summary, users can access well-organized detailed information including eligibility requirements, application methods, deadlines, and benefit amounts, all presented with clear visual hierarchy and large, readable fonts.
+4. User Story 5.1.4: Keyword Search and Result Sorting
+    - Users can actively search for specific welfare policies using the search functionality. The search page provides recommended keyword chips (such as "health," "care," "dementia," "employment," "welfare center," "housing") for quick access to common searches. Users can either tap these chips or enter their own keywords into the search bar. Search results are displayed in a list format and can be sorted by either relevance (matching score) or recency (newest policies first), allowing users to find the most appropriate or most up-to-date policies based on their needs.
+5. User Story 5.1.5: Bookmark Management
+    - Users can save policies of interest for future reference by tapping the bookmark icon on any policy detail page. Bookmarked policies are collected in a dedicated bookmark screen where users can review all their saved policies in one place. This feature enables users to compare multiple policies, keep track of benefits they want to apply for, and easily return to policies they've previously viewed without having to search again. Users can remove bookmarks by tapping the bookmark icon again when viewing a bookmarked policy.
+
+For detailed acceptance criteria with Given-When-Then scenarios, please refer to the respective sections in the [Requirements & Specifications](https://github.com/snuhcs-course/swpp-2025-project-team-08/wiki/Requirements-&-Specifications#51-user-stories) document.
 
 
 ### 3.3 Testing Result

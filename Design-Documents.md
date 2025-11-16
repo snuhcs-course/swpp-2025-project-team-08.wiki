@@ -56,6 +56,13 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 - The program_example is for the initial user preference.
 
+## 2.3. Recommendation Algorithm
+
+<img width="100%" height="auto" alt="System Architecture-2" src="https://github.com/user-attachments/assets/aab9a1f6-3a71-42ae-8cf2-3a5a78ee2569" />
+
+<img width="100%" height="auto" alt="System Architecture-3" src="https://github.com/user-attachments/assets/8c205269-ca54-46c7-897c-8c6e7dabd019" />
+
+
 # 3. Testing Plan
 - Our testing strategy for '잇다' is designed to validate both the technical architecture and the core business value: providing reliable, highly personalized policy information. We focus on ensuring the robustness of our MVVM architecture on the frontend and the performance of our API services on the backend.
 
@@ -73,13 +80,6 @@ The data pipeline class diagram consists of mainly three kind of classes.
 |--|------|------|------------|
 | Frontend (Android App)       | JUnit 4, MockK, Espresso | To validate the business logic within the ViewModel layer. Integration tests will verify the crucial interactions between ViewModels and the Repository, ensuring correct API communication and robust data flow throughout the app. Scope includes visibility, operations, and contents of UI elements like buttons and text fields. | >85% (Focus on critical ViewModel logic and data flow)              |
 | Backend (Spring Boot/Kotlin) | Spring Boot Test, JUnit 5, MockMvc                                                                                                                                                                        | To validate API endpoints and the core business logic within the Service layer. Integration tests will verify authentication, profile management, and essential data operations, ensuring secure and reliable service delivery. | >80% (Focus on critical authentication, profile logic, and all service layer transactions.)
-
-## 2.3. Recommendation Algorithm
-
-<img width="100%" height="auto" alt="System Architecture-2" src="https://github.com/user-attachments/assets/aab9a1f6-3a71-42ae-8cf2-3a5a78ee2569" />
-
-<img width="100%" height="auto" alt="System Architecture-3" src="https://github.com/user-attachments/assets/8c205269-ca54-46c7-897c-8c6e7dabd019" />
-
 
 
 ### 3.2 Acceptance Testing

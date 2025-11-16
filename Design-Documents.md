@@ -62,7 +62,23 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 <img width="100%" height="auto" alt="System Architecture-2" src="https://github.com/user-attachments/assets/aab9a1f6-3a71-42ae-8cf2-3a5a78ee2569" />
 
+### Stage 1: Candidate Generation
+
+1.  A **"User x Program" Two-Tower Model** is used to perform an initial ranking.
+2.  This stage filters the entire list down to the **Top 500** most relevant programs for the user.
+
 ### Stage2
+
+1.  **Parallel Scoring:** The 500 programs are evaluated by three separate Two-Tower Models based on specific user interactions:
+    * **"Liked" Program x Program:** Generates score **L**
+    * **"Bookmarked" Program x Program:** Generates score **B**
+    * **"See Less" Program x Program:** Generates score **S**
+
+2.  **Metric Calculation:** A final score (Metric) is calculated for each program using a weighted formula. This formula combines the new scores (L, B, S) with the original score from Stage 1 (U):
+
+    `Metric = w_l*L + w_b*B + w_u*U - w_s*S`
+
+3.  **Final Selection:** The 500 programs are ordered by this final metric, and the **Top 300 Ordered Programs** are selected as the final recommendation list.
 
 <img width="100%" height="auto" alt="System Architecture-3" src="https://github.com/user-attachments/assets/8c205269-ca54-46c7-897c-8c6e7dabd019" />
 

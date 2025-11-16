@@ -62,6 +62,8 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 <img width="100%" height="auto" alt="System Architecture-2" src="https://github.com/user-attachments/assets/aab9a1f6-3a71-42ae-8cf2-3a5a78ee2569" />
 
+<img width="100%" height="auto" alt="System Architecture-3" src="https://github.com/user-attachments/assets/8c205269-ca54-46c7-897c-8c6e7dabd019" />
+
 ### Stage 1: Candidate Generation
 
 1.  A **"User x Program" Two-Tower Model** is used to perform an initial ranking.
@@ -79,8 +81,6 @@ The data pipeline class diagram consists of mainly three kind of classes.
     `Metric = w_l*L + w_b*B + w_u*U - w_s*S`
 
 3.  **Final Selection:** The 500 programs are ordered by this final metric, and the **Top 300 Ordered Programs** are selected as the final recommendation list.
-
-<img width="100%" height="auto" alt="System Architecture-3" src="https://github.com/user-attachments/assets/8c205269-ca54-46c7-897c-8c6e7dabd019" />
 
 
 # 3. Testing Plan

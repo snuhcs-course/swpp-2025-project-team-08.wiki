@@ -7,32 +7,46 @@
 | 1.1.1   | 05 Oct 2025 | Add details and complete the low-fidelity docs |
 | 1.1.2   | 19 Oct 2025 | Add detail metrics and values to Non-functional Requirements &<br> Add more error handling cases to User Interface Requirements |
 | 1.1.3   | 15 Nov 2025 | Delete user story about deprecated old plan |
+| 1.2.0   | 15 Nov 2025 | Focus target customers on elderly welfare |
 
 # 2. Project Abstract
 
-A significant portion of government support policy budgets often fails to reach the public due to complex application procedures and fragmented information across various government sites. Individuals frequently miss out on available benefits because existing platforms lack true personalized recommendations and offer poor accessibility to the original, crucial policy documents.
+A significant portion of government support policy budgets often fails to reach **the elderly population** due to complex application procedures and fragmented information across various government sites. **Senior users** frequently miss out on available benefits because they have low digital literacy and find it difficult to understand complex administrative procedures.
 
-To solve this problem, **'잇다'** is developing a service that helps individuals easily and conveniently find and utilize support policies tailored specifically to them. We use a ReAct-based LLM approach to unify and automate policy data crawling across all levels of government, creating a single, comprehensive source. Based on user-provided data (age, income, residency, etc.), the system provides personalized policy recommendations, supports keyword search, and simplifies complex government announcements. This includes clear guidance on application procedures and a direct link to the official application page, ultimately maximizing citizen convenience and utilization.
+To solve this problem, **'잇다'** is developing a service that helps **seniors** and their families easily and conveniently find and utilize support policies tailored specifically to them. With **large fonts and intuitive UI** designed for the elderly, we use a ReAct-based LLM approach to **summarize only the core content of complex policy documents in an easy-to-understand manner**. Based on user-provided data (age, health status, residency, etc.), the system provides personalized policy recommendations and supports keyword search. This creates a virtuous cycle where the government increases the actual utilization rate of policies and seniors do not miss out on the welfare benefits they need, ultimately eliminating welfare blind spots and contributing to improving the quality of life in an aging society.
 
 # 3. Customer
 
-The target customers of '잇다' are all Korean citizens who wish to receive support through government policies but often miss opportunities because the scope of information they need to search is too broad. Regardless of age, gender, occupation, or income level, '잇다' provides personalized policy recommendations, helping individuals access sufficient support tailored to their needs.
+The target customers of '잇다' are **seniors aged 65 and above** and **family members and caregivers who care for the elderly**.
+
+### **Direct Users (Seniors):**
+
+- Elderly people with low accessibility to information about government welfare benefits
+- Those unfamiliar with digital devices who find it difficult to navigate complex websites
+- Those who struggle to understand policy content due to small fonts and complex administrative terminology
+- Those requiring special support such as seniors living alone, dementia patients, and those with chronic diseases
+
+### **Indirect Users (Family/Caregivers):**
+
+- Adult children who want to find welfare benefits on behalf of their parents or grandparents
+- Professionals in elderly care such as nursing facility workers and social workers
+
+They need various elderly welfare policies such as health checkups, care services, senior employment, and housing support, but often miss out on benefits due to lack of information accessibility and understanding.
 
 # 4. Competitive Landscape
 
-There is two market competitors. '정부24', and 'Wello'.
-But unlike them, our service **'잇다'** can be sharply differentiated by its outstanding personalization and user convenience.
+There are two market competitors: 'Government24' and 'Wello'.
+However, our service **'잇다'** can be sharply differentiated by its outstanding personalization and user convenience.
 
-Although two existing services include personalized recommendation feature, **'잇다'** offers a higher standard - _**superior recommendation accuracy and effectiveness in policy matching**_.
+Although both existing services include personalized recommendation features, **'잇다'** offers a higher standard by **superior recommendation accuracy and effectiveness in policy matching**.
 
-By offering user-friendly UX/UI and eliminating redundant features, processes and data, we enable users to concentrate solely on the necessary and correct policy information.
-Our use of the ReAct-based LLM ensures real-time data updates, providing users with a level of freshness and quality that significantly surpasses both competing services.
+By offering user-friendly UX/UI and eliminating redundant features, processes, and data, we enable users to concentrate solely on the necessary and correct policy information. Our use of the ReAct-based LLM ensures real-time data updates, and through **AI-based core policy summarization technology**, we help users easily understand complex policy documents.
 
 |                                      | 정부24 | Wello | 잇다 |
 |:------------------------------------:|:------:|:-----:|:----:|
 | Personalized Recommendation          | O      | O     | O    |
 | Intuitive UX/UI                      | X      | O     | O    |
-| Simplified Application Assistance    | X      | X     | O    |
+| AI-based Core Policy Summarization   | X      | X     | O    |
 | ReAct-based LLM for Unified Crawling | X      | X     | O    |
 | Real-time Updates                    | X      | X     | O    |
 
@@ -40,95 +54,105 @@ Our use of the ReAct-based LLM ensures real-time data updates, providing users w
 
 ## **5.1 User Stories**
 
-### **5.1.1 Authentication**
+### **5.1.1 Registration and Onboarding**
 
-- User Story
+**User Story:**
 
-  - As a user, I want to securely manage my account by registering, logging in and out, recovering my credentials, and deleting my account, so that I have full control over my access and personal data on the '잇다' service.
+- **As a** senior user,
+- **I want** to easily sign up, enter my personal information, and learn how to use the app,
+- **So that** I can receive welfare policy recommendations tailored to me.
 
-- Acceptance Criteria
+**Acceptance Criteria:**
 
-  - **Scenario: Successful registration and login**
-    - **Given** a new user is on the welcome screen.
-    - **When** the user enters valid credentials and taps "Register" button
-    - **Then** the user's account is created, and they are automatically logged in.
-  - **Scenario:  Automatic login**
-    - **Given** the user has a valid, unexpired JWT stored locally from a previous session.
-    - **When** the user launches the app.
-    - **Then** the app uses the stored JWT to authenticate the session, and the user is granted access without re-entering their credentials.
-  - **Scenario: Recovering forgotten login credentials**
-    - **Given** a user is on the login screen.
-    - **When** the user selects "Forgot Password?" and submits their registered email.
-    - **Then** the user receives an email with instructions to reset their password.
+- **Scenario:** New user completes registration and onboarding
+    - **Given:** A user launches the app for the first time
+    - **When:** The user completes sign-up → personal information input → preference survey → onboarding tutorial
+    - **Then:** The user is automatically logged in and navigated to the main page.
 
-### 5.1.2. User Profile
 
-- User Story
+### **5.1.2 Personalized Policy Recommendation**
 
-  - As a user who wants relevant and personalized government policy recommendations, I can enter, view, and edit my personal profile information (like age, income, residency, and occupation) and also exclude specific keywords from the recommendation algorithm, so that I can receive a curated list of policies most relevant to my current needs and circumstances.
+**User Story:**
 
-- Acceptance Criteria
+- **As a** senior looking for welfare benefits,
+- **I want** to view personalized welfare policies on the main page and filter them by category,
+- **So that** I can quickly find the policies I need.
 
-  - **Scenario: Enter, Edit and View Profile**
-    - **Given** I have successfully created an account
-    - **When** I am first logged in
-    - **Then** I am required to complete the personal information form to proceed.
-    - **Given** I have successfully entered basic personal information after first log in and on the Profile/Personalization settings page
-    - **When** I click and *edit profile* page
-    - **Then** the system displays my saved personal information including name, age, gender, address, marital status, occupation, household size, and income, etc.
-    - And **When** I **edit the personal informations and tap the ‘save changes’ button**
-    - **Then** my profile is immediately updated, and the new information is used to generate my policy recommendations
-  - **Scenario: Exclude Irrelevant Policies**
-    - **Given** I am on the **Personalization settings - Exclude irrelevant policies** page
-    - **When** I click the ‘x’ button on a keyword labels (e.g., "**agriculture**" or "**student loan**") into the **"Excluded Keywords"** field
-    - **And When** I save the exclusion list
-    - **Then** the recommendation algorithm immediately removes any policies containing the excluded keywords from my personalized recommendations
-    - And **When** I view my policy recommendations
-    - **Then** the displayed list is generated based on my **up-to-date personal information** and **does not contain policies with my excluded keywords**
+**Acceptance Criteria:**
 
-### **5.1.3 Policy Recommendation**
+- **Scenario:** User views recommended policies on the main feed
+    - **Given:** A user is logged in and on the main page
+    - **When:** The user views the main page
+    - **Then:** A list of personalized recommended policies is displayed, and the user can filter them by category (All, Poverty Relief, Health/Medical, Care/Nursing, Dementia-related, Employment/Jobs, Social/Leisure Activities, Housing Support, Other).
 
-- **User Story**
 
-  - As a user who wants to easily discover relevant government support policies, I can view personalized and categorized policy recommendations based on my personal information, so that I can efficiently find policies that match my needs and take action on them.
+### **5.1.3 Policy Details and AI Summary**
 
-- **Acceptance Criteria**
+**User Story:**
 
-  - **Scenario: Personalized policy recommendation and interaction**
-    - **Given** I have entered my personal information such as age, occupation, income, and residency in my profile
-    - **When** I enter the main feed page
-    - **Then** I see a personalized feed displaying recommended policies that match my profile
-    - **And** the feed also provides categorized sections (e.g., Youth, Business, Housing) and a bookmarked section that allow me to browse both specific types of support and my saved policies.
-    - And **When** I tap on a policy feed
-    - **Then** I am redirected to a detailed policy page that clearly presents the eligibility, benefits, application procedures, and deadlines
-    - And **When** I click a star button on the right-upper corner of a policy page I want to keep track of
-    - **Then** I can bookmark it to my favorites list for later review
+- **As a** user who finds complex policy documents difficult to understand,
+- **I want** to view AI-generated core summaries and well-organized detailed information on the policy detail page,
+- **So that** I can easily understand the policy and determine my eligibility.
 
-### **5.1.4 Policy Search**
+**Acceptance Criteria:**
 
-- **User Story**
+- **Scenario:** User views AI summary and detailed information on the policy detail page
+    - **Given:** A user is interested in a specific policy from the policy feed
+    - **When:** The user taps on a policy card
+    - **Then:** An AI-generated core summary is displayed along with well-organized detailed information including eligibility requirements, application methods, and deadlines.
 
-  - As a user looking for specific policies, I can search for policies using keywords and view the results in a structured list, so that I can quickly find and review policies relevant to my needs without browsing everything manually.
+### **5.1.4 Keyword Search and Result Sorting**
 
-- **Acceptance Criteria**
+**User Story:**
 
-  - **Scenario: Search and view policy which I want**
-    - **Given** I am on the policy search page
-    - **When** I have entered a valid keyword (e.g., "scholarship" or "small business support") and click the enter button
-    - **Then** I redirect to the search page that displays a list of matching policies including each policy’s title, summary, eligibility tag, and application status
-    - And **When** I tap on one of the listed policies
-    - **Then** I am redirected to the detailed policy page
-    - **And** the page clearly shows the eligibility criteria, benefits, application procedures, deadlines, and an official link to apply
-    - And **When** I click back button
-    - **Then** I return to the search results page with my previous keyword and results remained visible for continued browsing
+- **As a** user looking for specific welfare benefits,
+- **I want** to search for policies by entering keywords and sort results by relevance or recency,
+- **So that** I can quickly find the information I need.
 
+**Acceptance Criteria:**
+
+- **Scenario:** User searches for policies by keyword and sorts results
+    - **Given:** A user is on the search page
+    - **When:** The user selects a recommended keyword chip or enters a keyword in the search bar and searches
+    - **Then:** A list of relevant policies is displayed, sorted by relevance or recency.
+
+
+### **5.1.5 Bookmark Management**
+
+**User Story:**
+
+- **As a** user who wants to compare multiple policies,
+- **I want** to bookmark policies of interest and view them later,
+- **So that** I can revisit and compare them when needed.
+
+**Acceptance Criteria:**
+
+- **Scenario:** User bookmarks policies and views the bookmark list
+    - **Given:** A user is on a policy detail page
+    - **When:** The user taps the bookmark icon
+    - **Then:** The policy is saved to the bookmark list and can be viewed on the bookmark screen.
+
+### **5.1.6 Accessibility Settings**
+
+**User Story:**
+
+- **As a** senior user with poor vision,
+- **I want** to adjust font size and enable dark mode on the profile page,
+- **So that** I can use the app in a comfortable environment for my eyes.
+
+**Acceptance Criteria:**
+
+- **Scenario:** User changes accessibility settings
+    - **Given:** A user is in the settings menu on the profile page
+    - **When:** The user changes font size or dark mode settings
+    - **Then:** The changes are immediately applied throughout the entire app.
 
 # 6. Non-functional Requirements
 No. | Requirement | Details with Metric & Target Value
 -- | -- | --
 1 | Information Reliability & Accuracy | Data Synchronization Interval: Policy information must be reflected in the system within $1$ hour of being updated in official government sources.   Data Accuracy: The policy information discrepancy rate must be less than $0.05\%$.
 2 | Intuitive User Interface (Usability) | Key Task Completion Time: Novice users must be able to find and understand a personalized policy within $90$ seconds of installing the app.   LLM Response Latency: The response latency for the LLM-based summarization feature must be under $2$ seconds.
-3 | Personalization Recommendation Accuracy | Application Conversion Rate: The proportion of 'Apply' button clicks relative to policy feed exposures must be $15\%$ or higher.   Top Recommendation Click-Through Rate (CTR): The CTR for the top $5$ recommended policies shown must be $40\%$ or higher.
+3 | Accessibility | Font Size Adjustment: Users must be able to freely adjust their preferred font size in the app settings, with changes immediately reflected throughout the entire app.<br>Dark Mode Support: Dark mode must be provided for users with poor vision, and settings changes must be applied immediately.
 4 | Security & Data Protection | As the service handles highly sensitive personal information, security is a critical requirement. All sensitive user data stored across servers will be protected with encryption, while JWT token-based access control will be enforced to safeguard all sensitive API endpoints. $100\%$ of sensitive API calls must pass JWT token validation, with a validation time of $100$ milliseconds or less.
 5 | Performance & Response Speed | Feed Loading Latency: The personalized policy feed must fully load within $1.5$ seconds for $95\%$ of user requests.
 

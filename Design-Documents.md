@@ -29,9 +29,9 @@ The frontend class diagram consists of mainly three kind of classes.
 - Composables: There are various composables rendering corresponding pages layouts. (diagram blocks with @Composable tag)
 
 ### 2.2.2. Backend Class Diagram
-The core database architecture centers on two independent data resources: Users and Programs. The Users entity serves as the singular source for all eligibility data, encompassing demographic and economic factors like age, address, and household income. The Programs entity functions as the repository for all crawlable policy information, detailing the title, administering department, content, and applicable application dates. Crucially, these two main tables are currently unlinked. The system relies on an external matching service to correlate a User's attributes with the qualification criteria extracted from the Program's content to generate personalized recommendations.
+The presented class diagram illustrates the architecture for customized program recommendation services, and the core is comprised of two independent primary entities, User and Program. The User class vectorizes and stores user preferences, including personal information and economic eligibility requirements (household_income, birth_date), as well as preference_embedding, and the Program class details the application period, operating entity, and detailed eligibility criteria (eligibility_min_income, eligibility_max_age) and provides the data needed for AI matching, including embedding of program content. These two classes are connected in a many-to-many relationship through a connection class called Bookmark and ProgramLike, which records the user's explicit interests, which supports a highly personalized matching system that collects user behavior data, compares user qualifications and program criteria, and simultaneously performs embedding-based similarity recommendations.
 
-<img style="max-width: 100%; height: auto;" alt="제목 없는 다이어그램 drawio (1)" src="https://github.com/user-attachments/assets/2fa539e9-6afb-43f7-bb1c-88cdbbf4fa19" />
+<img style="max-width: 100%; height: auto;" alt="diagram" src="https://github.com/user-attachments/assets/1245db7c-4cc1-4f83-a7b8-eecc2b0116e7" />
 
 ### 2.2.3. Data Pipeline Class Diagram
 

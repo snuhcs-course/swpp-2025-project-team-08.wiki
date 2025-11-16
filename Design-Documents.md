@@ -132,6 +132,14 @@ For detailed acceptance criteria with Given-When-Then scenarios, please refer to
 |--|------|-------------|
 |    Unit Test    | Screen-specific ViewModels: state reducers, input validation, mapping/parsing, side-effect triggers, error/loading states, navigation intents. | We unit-test by decomposing each screen’s ViewModel into granular responsibilities and verifying each behavior with mocked repositories and coroutine test utilities.             |
 | Integration Test | Verify ViewModel↔Repository interactions, correct API mapping and error propagation, state→UI rendering, navigation intents, and caching/retry behavior.                                                                                                                                                                      | Run with real/fake repositories and mocked network cases (success/failure/latency) to assert UiState transitions, UI behavior, side effects, and navigation outcomes. |
+  - Frontend Unit Test Result 
+<img width="1093" height="467" alt="스크린샷 2025-11-16 205124" src="https://github.com/user-attachments/assets/9ddc9905-d97d-4436-902e-78c17d882b37" />
+<img width="1030" height="827" alt="스크린샷 2025-11-16 205133" src="https://github.com/user-attachments/assets/850a3ea5-91b4-48be-bbdd-e9503ab7101d" />
+<img width="1074" height="1037" alt="스크린샷 2025-11-16 205146" src="https://github.com/user-attachments/assets/7ff86fc8-2742-4733-9cac-64b73ceb14ee" />
+<img width="1078" height="542" alt="스크린샷 2025-11-16 205156" src="https://github.com/user-attachments/assets/bfa02ced-bb21-4d8a-90ce-4a39c48fba4d" />
+
+  - Frontend Integration Test Result
+<img width="1219" height="345" alt="스크린샷 2025-11-16 204249" src="https://github.com/user-attachments/assets/8e1f4c9b-49af-4b41-93e9-6115cf52de00" />
 
 - Backend
 

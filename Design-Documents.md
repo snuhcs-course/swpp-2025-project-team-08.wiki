@@ -58,7 +58,11 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 ## 2.3. Recommendation Algorithm
 
+### Overall Recommendation Process
+
 <img width="100%" height="auto" alt="System Architecture-2" src="https://github.com/user-attachments/assets/aab9a1f6-3a71-42ae-8cf2-3a5a78ee2569" />
+
+### Stage2
 
 <img width="100%" height="auto" alt="System Architecture-3" src="https://github.com/user-attachments/assets/8c205269-ca54-46c7-897c-8c6e7dabd019" />
 

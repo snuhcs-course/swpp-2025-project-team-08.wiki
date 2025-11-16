@@ -12,7 +12,8 @@
 # 2. System Design
 ## 2.1. System Architecture
 
-<img width="100%" height="auto" alt="Screenshot 2025-10-05 at 3 15 47 PM" src="https://github.com/user-attachments/assets/27bdbcb9-41bb-445b-9f8d-113bf905575b" />
+<img width="100%" height="auto" alt="System Architecture" src="https://github.com/user-attachments/assets/7b6b93c3-dcd3-4706-9035-7bd789cee094" />
+
 
 
 ## 2.2. Class Diagrams and Data Models

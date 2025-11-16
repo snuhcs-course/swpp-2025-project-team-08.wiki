@@ -8,6 +8,7 @@
 | 1.1.2   | 19 Oct 2025 | Add detail metrics and values to Non-functional Requirements &<br> Add more error handling cases to User Interface Requirements |
 | 1.1.3   | 15 Nov 2025 | Delete user story about deprecated old plan |
 | 1.2.0   | 15 Nov 2025 | Focus target customers on elderly welfare |
+| 1.2.1   | 16 Nov 2025 | Modify Wireframe |
 
 # 2. Project Abstract
 
@@ -158,18 +159,17 @@ No. | Requirement | Details with Metric & Target Value
 
 # 7. User Interface Requirements
 ### 7.1 잇다 overall interface
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/13c83011-ffd3-486b-91d4-1213828b8e93" />
+
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/ffde22b1-02aa-4918-b9fa-c0cf038e22a8" />
 
 ### 7.2 Error handling at auth
 
 #### 7.2.1 Login
-<img src="https://github.com/user-attachments/assets/e96b171d-78cb-4961-9c22-61522e8ad613" width="720" />
+<img src="https://github.com/user-attachments/assets/62b8caff-dfa6-4dda-8655-ed7f875e41fa" width="720"/>
 
-#### 7.2.2 Reset Password
-<img src="https://github.com/user-attachments/assets/d8825d9f-0717-4bd8-88b8-2a7a34638cac" width="520" />
 
-#### 7.2.3 SignUp
-<img src="https://github.com/user-attachments/assets/34b32b5e-1529-40a1-8a19-c7ab46516ec2" width="520" />
+#### 7.2.2 SignUp
+<img src="https://github.com/user-attachments/assets/5f4bb16f-ede9-4f02-be50-72115240e8dd" width="520"/>
 
 
 

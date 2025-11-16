@@ -69,7 +69,7 @@ The data pipeline class diagram consists of mainly three kind of classes.
 1.  A **"User x Program" Two-Tower Model** is used to perform an initial ranking.
 2.  This stage filters the entire list down to the **Top 500** most relevant programs for the user.
 
-### Stage2
+### Stage2: Re-ranking (Detailed Scoring)
 
 1.  **Parallel Scoring:** The 500 programs are evaluated by three separate Two-Tower Models based on specific user interactions:
     * **"Liked" Program x Program:** Generates score **L**

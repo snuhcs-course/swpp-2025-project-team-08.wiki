@@ -6,6 +6,7 @@
 | 1.1.1   | 05 Oct 2025 | Add Pictures and details         |
 | 2.1.0   | 19 Oct 2025 | Fix Backend Class Diagram/DB Model|
 | 3.1.0   | 02 Nov 2025 | Fix Testing Plan, Update System Architecture, Add Data Pipeline Class Diagram |
+| 4.0.0   | 16 Nov 2025 | Fix Architecture, Class Diagram |
 
 
 

@@ -19,14 +19,14 @@
 ## 2.2. Class Diagrams and Data Models
 ### 2.2.1. Android Class Diagram
 
-<img style="max-width: 100%; height: auto;" alt="UML class (1)" src="https://github.com/user-attachments/assets/1d7430a5-0620-4b33-ab3b-7d616b8a0871" />
-<img style="max-width: 100%; height: auto;" alt="frontend_class_diagram drawio" src="https://github.com/user-attachments/assets/dde74a90-cdb3-4af5-8725-0b719ecc5837" />
+<img style="max-width: 100%; height: auto;" alt="frontend_class_diagram drawio" src="https://github.com/user-attachments/assets/66ecd509-bf90-4667-8f43-c4f34abf198c" />
+
 
 The frontend class diagram consists of mainly three kind of classes.
 
-- Activity: MainActivity is the main screen of the app. It is responsible for redirecting to login page or showing all pages.
+- Activity: MainActivity is the startpoint of the app. It is responsible for redirecting to AppNavHos which navigates to all pages.
 
-- View Models: There are two view models in our app, which are MainViewModel and AuthViewModel. These view models handle all logic for every pages / auth logic for each.
+- View Models: There are ViewmMdels containing functions and UiStates connecting API and views (Screens). Route connects ViewModels and Views, and Repository connects API and ViewModels. These ViewModels handle and send almost every logics and states for each Views.
 
 - Composables: There are various composables rendering corresponding pages layouts. (diagram blocks with @Composable tag)
 

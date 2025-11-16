@@ -51,8 +51,8 @@ The data pipeline class diagram consists of mainly three kind of classes.
 ### 2.2.4. DB Model
 **DB Schema**
 
-<img style="max-width: 100%; height: auto;" alt="ITDA-2" src="https://github.com/user-attachments/assets/f3f3cf00-903a-4815-94ab-96eb590cd327" />
-
+<img style="max-width: 100%; height: auto;" alt="dbdiagram" src="https://github.com/user-attachments/assets/d1bc8f31-51df-4513-8888-ad696bf01f33" />
+- The program_example is for the initial user preference.
 
 # 3. Testing Plan
 - Our testing strategy for '잇다' is designed to validate both the technical architecture and the core business value: providing reliable, highly personalized policy information. We focus on ensuring the robustness of our MVVM architecture on the frontend and the performance of our API services on the backend.

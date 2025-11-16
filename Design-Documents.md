@@ -76,7 +76,7 @@ The data pipeline class diagram consists of mainly three kind of classes.
 
 ### 3.2 Acceptance Testing
 
-The following 5 user stories have been selected for User Acceptance Testing (UAT). These user stories are defined in detail in our [Requirements & Specifications](https://github.com/snuhcs-course/swpp-2025-project-team-08/wiki/Requirements-&-Specifications#51-user-stories) document and will not be modified after Iteration 3.
+The following 5 user stories have been selected for User Acceptance Testing (UAT). These user stories are defined in detail in our [Requirements & Specifications](https://github.com/snuhcs-course/swpp-2025-project-team-08/wiki/Requirements-&-Specifications#51-user-stories) document.
 
 **Selected User Stories for UAT:**
 

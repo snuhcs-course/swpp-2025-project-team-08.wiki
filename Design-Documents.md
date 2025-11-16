@@ -20,6 +20,7 @@
 ### 2.2.1. Android Class Diagram
 
 <img style="max-width: 100%; height: auto;" alt="UML class (1)" src="https://github.com/user-attachments/assets/1d7430a5-0620-4b33-ab3b-7d616b8a0871" />
+<img style="max-width: 100%; height: auto;" alt="frontend_class_diagram drawio" src="https://github.com/user-attachments/assets/dde74a90-cdb3-4af5-8725-0b719ecc5837" />
 
 The frontend class diagram consists of mainly three kind of classes.
 

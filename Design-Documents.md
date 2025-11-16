@@ -101,7 +101,7 @@ The data pipeline class diagram consists of mainly three kind of classes.
 | Test Type   | Scope | Description       |
 |--|--------|------------|
 |    Unit Test    | Service Layer Logic (e.g., Password hashing/verification, User creation/update, Custom validation logic) | Verify individual service methods using mocked repository/external components to isolate and test specific business rules and exceptions (SignUpEmailConflictException, LogInInvalidPasswordException, etc.). |
-| Integration Test | Controller/API Endpoints (Authentication, Profile: /api/v1/auth/signup, /api/v1/my-profile, etc.) | Use MockMvc with a test database (@ActiveProfiles("test")) to simulate end-to-end HTTP requests. Assert correct HTTP status codes (200 OK, 400 Bad Request, 409 Conflict, etc.), response schema, and persistent state changes (user creation, profile update). |
+| Integration Test | Controller/API Endpoints (Authentication, Profile: /api/v1/auth/signup, /api/v1/my-profile, etc.) | Use MockMvc to simulate end-to-end HTTP requests. Assert correct HTTP status codes (200 OK, 400 Bad Request, 409 Conflict, etc.), response schema, and persistent state changes (user creation, profile update). |
   - Backend Test Result(11/16) <img style="max-width: 100%; height: auto;" alt="test coverage" src="https://github.com/user-attachments/assets/ba9f6790-0966-48aa-aec2-8a3cad0a0379" />
 
 

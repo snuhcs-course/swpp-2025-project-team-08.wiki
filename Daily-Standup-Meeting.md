@@ -1938,33 +1938,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
+* ✅ Yesterday: implement darkmode and fontsize for the other pages
+* 🔧 Today: None
 * ⚠️ Blockers:
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: update BE design docs
+* 🔧 Today: refreshToken
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Submit Iter #4
+* 🔧 Today: None
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Update Data Loader
+* 🔧 Today: Planning Recommendation Implementation
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Implement bookmark, improve UX
+* 🔧 Today: fix UX
+* ⚠️ Blockers: None
 
 </details>
 

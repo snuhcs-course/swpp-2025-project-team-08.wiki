@@ -2218,33 +2218,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: refactor profile
+* 🔧 Today: complement color scheme
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: refreshToken
+* 🔧 Today: User-Program address handling
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: implement splash screen
+* 🔧 Today: implement authrepository test
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: complete feed cache
+* 🔧 Today: category for feed cache
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Fix UI
+* 🔧 Today: Fix UI/UX & Refactoring the codes
+* ⚠️ Blockers: like/dislike api & new crawled programs
 
 </details>
 

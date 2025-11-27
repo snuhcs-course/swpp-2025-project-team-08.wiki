@@ -2294,9 +2294,9 @@
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday: User-Program address matching
-* 🔧 Today: User-Program address matching
-* ⚠️ Blockers: None
+* ✅ Yesterday: User-Program address handling
+* 🔧 Today: User-Program address handling
+* ⚠️ Blockers: DB data reload
 
 **🧑‍💻 윤시헌**
 

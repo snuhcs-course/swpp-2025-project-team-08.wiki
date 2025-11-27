@@ -2253,33 +2253,33 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: None 
+* 🔧 Today: improve proflie design
+* ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: User-Program address matching
+* 🔧 Today: User-Program address
+* ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: implement authrepository test
+* 🔧 Today: design pattern report
+* ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: category for feed cache
+* 🔧 Today: improve embedding
+* ⚠️ Blockers: None (edited)
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday:
-* 🔧 Today:
-* ⚠️ Blockers:
+* ✅ Yesterday: Fix UI/UX & Implement Like/Dislike
+* 🔧 Today: Write Design Pattern Report
+* ⚠️ Blockers: new crawled programs
 
 </details>
 
@@ -2288,8 +2288,8 @@
 
 **🧑‍💻 류선재**
 
-* ✅ Yesterday: None
-* 🔧 Today: improve proflie design
+* ✅ Yesterday: improve unit test
+* 🔧 Today: fix logout
 * ⚠️ Blockers: None 
 
 **🧑‍💻 박원석**
@@ -2300,21 +2300,21 @@
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday: implement authrepository test
-* 🔧 Today: design pattern report
+* ✅ Yesterday: None
+* 🔧 Today: Design Pattern Report
 * ⚠️ Blockers: None 
 
 **🧑‍💻 이승엽**
 
-* ✅ Yesterday: category for feed cache
-* 🔧 Today: improve embedding
-* ⚠️ Blockers: None(edited)
+* ✅ Yesterday: improve embedding
+* 🔧 Today: Load all data
+* ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
 * ✅ Yesterday: Fix UI/UX & Implement Like/Dislike
 * 🔧 Today: Write Design Pattern Report
-* ⚠️ Blockers: new crawled programs
+* ⚠️ Blockers: None
 
 </details>
 

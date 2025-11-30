@@ -7,6 +7,8 @@
 | 2.1.0   | 19 Oct 2025 | Fix Backend Class Diagram/DB Model|
 | 3.1.0   | 02 Nov 2025 | Fix Testing Plan, Update System Architecture, Add Data Pipeline Class Diagram |
 | 4.0.0   | 16 Nov 2025 | Fix Architecture, Class Diagram |
+| 5.0.0   | 30 Nov 2025 | Update Data Pipeline Class Diagram, Recommendation Algorithm |
+
 
 
 
@@ -38,7 +40,9 @@ The presented class diagram illustrates the architecture for customized program 
 
 ### 2.2.3. Data Pipeline Class Diagram
 
-<img style="max-width: 100%; height: auto;" alt="Data Pipeline Diagram drawio-2" src="https://github.com/user-attachments/assets/f070ceec-27cb-492b-9e9d-d138133acba9" />
+<img style="max-width: 100%; height: auto;" alt="data-pipeline" src="https://github.com/user-attachments/assets/ac22b20c-64ba-4c07-b5c8-a28705e43db2" />
+
+
 
 The data pipeline class diagram consists of mainly three kind of classes.
 
@@ -66,9 +70,9 @@ We designed the following recommendation algorithm during Iteration 4. The imple
 
 ### Overall Recommendation Process
 
-<img width="100%" height="auto" alt="System Architecture-2" src="https://github.com/user-attachments/assets/aab9a1f6-3a71-42ae-8cf2-3a5a78ee2569" />
+<img width="100%" height="auto" alt="recommendation-1" src="https://github.com/user-attachments/assets/7d049280-c0fa-48aa-a80b-375460c15751" />
 
-<img width="100%" height="auto" alt="System Architecture-3" src="https://github.com/user-attachments/assets/8c205269-ca54-46c7-897c-8c6e7dabd019" />
+<img width="100%" height="auto" alt="recommendation-2" src="https://github.com/user-attachments/assets/1b774a22-d048-45b2-ad18-179be5b3362e" />
 
 ### Stage 1: Candidate Generation
 
@@ -77,7 +81,7 @@ We designed the following recommendation algorithm during Iteration 4. The imple
 
 ### Stage2: Re-ranking (Detailed Scoring)
 
-1.  **Parallel Scoring:** The 500 programs are evaluated by three separate Two-Tower Models based on specific user interactions:
+1.  **Parallel Scoring:** The 800 programs are evaluated by three separate Two-Tower Models based on specific user interactions:
     * **"Liked" Program x Program:** Generates score **L**
     * **"Bookmarked" Program x Program:** Generates score **B**
     * **"See Less" Program x Program:** Generates score **S**
@@ -86,7 +90,7 @@ We designed the following recommendation algorithm during Iteration 4. The imple
 
     `Metric = w_l*L + w_b*B + w_u*U - w_s*S`
 
-3.  **Final Selection:** The 500 programs are ordered by this final metric, and the **Top 300 Ordered Programs** are selected as the final recommendation list.
+3.  **Final Selection:** The 800 programs are ordered by this final metric, and the **Top 500 Ordered Programs** are selected as the final recommendation list.
 
 
 # 3. Testing Plan

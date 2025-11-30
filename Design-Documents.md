@@ -118,16 +118,32 @@ The following 5 user stories have been selected for User Acceptance Testing (UAT
 
 **Selected User Stories for UAT:**
 
-1. User Story 5.1.1: Registration and Onboarding
-    - New users can easily complete the entire onboarding process from sign-up to automatic login. The process includes account creation, entering personal information (name, birth date, gender, address, marital status, education level, household size, income, employment status), completing a preference survey where users select tags relevant to their situation (such as living alone, dementia, diabetes, basic livelihood recipient), and going through an interactive onboarding tutorial that teaches app usage. Upon completion, users are automatically logged in and navigated to the main page where they can immediately access personalized policy recommendations.
-2. User Story 5.1.2: Personalized Policy Recommendation
-    - Users can view a personalized feed of welfare policies tailored to their profile on the main page. The system displays recommended policies based on the user's personal information and preferences. Users can browse policies across multiple categories including All, Poverty Relief, Health/Medical, Care/Nursing, Dementia-related, Employment/Jobs, Social/Leisure Activities, Housing Support, and Other. By selecting different categories, users can filter the policy feed to focus on specific areas of interest, enabling them to quickly find relevant benefits.
-3. User Story 5.1.3: Policy Details and AI Summary
-    - When users tap on a policy card from the feed, they are taken to a detailed policy page that presents information in an accessible format. The page features an AI-generated core summary at the top that distills complex policy documents into easy-to-understand key points, specifically designed for elderly users who may struggle with administrative terminology. Below the summary, users can access well-organized detailed information including eligibility requirements, application methods, deadlines, and benefit amounts, all presented with clear visual hierarchy and large, readable fonts.
-4. User Story 5.1.4: Keyword Search and Result Sorting
-    - Users can actively search for specific welfare policies using the search functionality. The search page provides recommended keyword chips (such as "health," "care," "dementia," "employment," "welfare center," "housing") for quick access to common searches. Users can either tap these chips or enter their own keywords into the search bar. Search results are displayed in a list format and can be sorted by either relevance (matching score) or recency (newest policies first), allowing users to find the most appropriate or most up-to-date policies based on their needs.
-5. User Story 5.1.5: Bookmark Management
-    - Users can save policies of interest for future reference by tapping the bookmark icon on any policy detail page. Bookmarked policies are collected in a dedicated bookmark screen where users can review all their saved policies in one place. This feature enables users to compare multiple policies, keep track of benefits they want to apply for, and easily return to policies they've previously viewed without having to search again. Users can remove bookmarks by tapping the bookmark icon again when viewing a bookmarked policy.
+### 3.2 Acceptance Testing
+
+The following 5 user stories have been selected for User Acceptance Testing (UAT). These user stories are defined in detail in our [Requirements & Specifications](https://github.com/snuhcs-course/swpp-2025-project-team-08/wiki/Requirements-&-Specifications#51-user-stories) document.
+
+**Selected User Stories for UAT:**
+
+1. User Story 5.1.2: Personalized Policy Recommendation
+- As a senior looking for welfare benefits, I want to view personalized welfare policies based on the personal information I entered, so that I can quickly find the policies I need.
+- Given the users are signing up, When they enter and select their personalized characteristics, Then they can see the personalized program recommendation on the home page.
+
+2. User Story 5.1.3: Policy Details and AI Summary
+- As a user who finds complex policy documents difficult to understand, I want to view AI-generated summaries and well-organized detailed information on the policy detail page, so that I can easily understand the policy and determine my eligibility.
+Given A user is interested in a specific policy from the policy feed, When The user taps on a policy card, Then Policy Detail page with AI-generated summary is displayed along with well-organized detailed information including eligibility requirements, application methods, and deadlines.
+
+3. User Story 5.1.4: Keyword Search and Result Sorting
+- As a user looking for specific welfare benefits, I want to search for policies by entering keywords and sort results by relevance or recency,
+So that I can quickly find the information I need.
+- Given A user is on the search page, When The user selects a recommended keyword chip or enters a keyword in the search bar and searches, Then A list of relevant policies is displayed, sorted by relevance or recency.
+
+4. User Story 5.1.5: Bookmark Management
+- As a user who wants to compare multiple policies, I want to bookmark policies of interest and view them later, So that I can revisit and compare them when needed.
+- Given the user is viewing a program card / program detail page, When they tap the bookmark icon, Then the policy is saved to a dedicated bookmark screen.
+
+5. User story 5.1.6 Accessibility Settings
+- As a senior user with poor vision, I want to adjust font size and enable dark mode on the profile page, So that I can use the app in a comfortable environment for my eyes.
+- Given A user is in the settings menu on the profile page, When The user changes font size or dark mode settings, Then The changes are immediately applied throughout the entire app.
 
 For detailed acceptance criteria with Given-When-Then scenarios, please refer to the respective sections in the [Requirements & Specifications](https://github.com/snuhcs-course/swpp-2025-project-team-08/wiki/Requirements-&-Specifications#51-user-stories) document.
 

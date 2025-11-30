@@ -34,7 +34,7 @@ The frontend class diagram consists of mainly three kind of classes.
 ### 2.2.2. Backend Class Diagram
 The presented class diagram illustrates the architecture for customized program recommendation services, and the core is comprised of two independent primary entities, User and Program. The User class vectorizes and stores user preferences, including personal information and economic eligibility requirements (household_income, birth_date), as well as preference_embedding, and the Program class details the application period, operating entity, and detailed eligibility criteria (eligibility_min_income, eligibility_max_age) and provides the data needed for AI matching, including embedding of program content. These two classes are connected in a many-to-many relationship through a connection class called Bookmark and ProgramLike, which records the user's explicit interests, which supports a highly personalized matching system that collects user behavior data, compares user qualifications and program criteria, and simultaneously performs embedding-based similarity recommendations.
 
-<img style="max-width: 100%; height: auto;" alt="diagram" src="https://github.com/user-attachments/assets/1245db7c-4cc1-4f83-a7b8-eecc2b0116e7" />
+<img style="max-width: 100%; height: auto;" alt="classDiagram drawio" src="https://github.com/user-attachments/assets/7c6e73d4-5ca0-410a-a4ac-8453a7736720" />
 
 ### 2.2.3. Data Pipeline Class Diagram
 
@@ -54,9 +54,11 @@ The data pipeline class diagram consists of mainly three kind of classes.
 ### 2.2.4. DB Model
 **DB Schema**
 
-<img style="max-width: 100%; height: auto;" alt="dbdiagram" src="https://github.com/user-attachments/assets/d1bc8f31-51df-4513-8888-ad696bf01f33" />
+<img style="max-width: 100%; height: auto;" alt="itdadbdiagram" src="https://github.com/user-attachments/assets/2a1273e5-9e44-45db-b2ee-bc0f35960e09" />
 
 - The program_example is for the initial user preference.
+- The feed_cache is the programs' recommendation order for a user.
+- postcode_mapping is for the User-Program address matching.
 
 ## 2.3. Recommendation Algorithm
 
@@ -149,6 +151,6 @@ For detailed acceptance criteria with Given-When-Then scenarios, please refer to
 |--|--------|------------|
 |    Unit Test    | Service Layer Logic (e.g., Password hashing/verification, User creation/update, Custom validation logic) | Verify individual service methods using mocked repository/external components to isolate and test specific business rules and exceptions (SignUpEmailConflictException, LogInInvalidPasswordException, etc.). |
 | Integration Test | Controller/API Endpoints (Authentication, Profile: /api/v1/auth/signup, /api/v1/my-profile, etc.) | Use MockMvc to simulate end-to-end HTTP requests. Assert correct HTTP status codes (200 OK, 400 Bad Request, 409 Conflict, etc.), response schema, and persistent state changes (user creation, profile update). |
-  - Backend Test Result(11/16) <img style="max-width: 100%; height: auto;" alt="test coverage" src="https://github.com/user-attachments/assets/ba9f6790-0966-48aa-aec2-8a3cad0a0379" />
+  - Backend Test Result(11/30) <img style="max-width: 100%; height: auto;" alt="test coverage" src="https://github.com/user-attachments/assets/f9d0728e-be3c-44ec-af86-afba6c69f499" />
 
 

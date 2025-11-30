@@ -137,13 +137,19 @@ For detailed acceptance criteria with Given-When-Then scenarios, please refer to
 |    Unit Test    | Screen-specific ViewModels: state reducers, input validation, mapping/parsing, side-effect triggers, error/loading states, navigation intents. | We unit-test by decomposing each screen’s ViewModel into granular responsibilities and verifying each behavior with mocked repositories and coroutine test utilities.             |
 | Integration Test | Verify ViewModel↔Repository interactions, correct API mapping and error propagation, state→UI rendering, navigation intents, and caching/retry behavior.                                                                                                                                                                      | Run with real/fake repositories and mocked network cases (success/failure/latency) to assert UiState transitions, UI behavior, side effects, and navigation outcomes. |
   - Frontend Unit Test Result 
-<img width="1093" height="467" alt="스크린샷 2025-11-16 205124" src="https://github.com/user-attachments/assets/9ddc9905-d97d-4436-902e-78c17d882b37" />
-<img width="1030" height="827" alt="스크린샷 2025-11-16 205133" src="https://github.com/user-attachments/assets/850a3ea5-91b4-48be-bbdd-e9503ab7101d" />
-<img width="1074" height="1037" alt="스크린샷 2025-11-16 205146" src="https://github.com/user-attachments/assets/7ff86fc8-2742-4733-9cac-64b73ceb14ee" />
-<img width="1078" height="542" alt="스크린샷 2025-11-16 205156" src="https://github.com/user-attachments/assets/bfa02ced-bb21-4d8a-90ce-4a39c48fba4d" />
+<img width="1043" height="125" alt="image" src="https://github.com/user-attachments/assets/5d7f0a7e-6390-4784-8063-c4d566e0feec" />
+<img width="1043" height="100" alt="image" src="https://github.com/user-attachments/assets/7a52105d-4eec-4417-bec7-8604f7e2e952" />
+<img width="1043" height="119" alt="image" src="https://github.com/user-attachments/assets/2c410d0d-dfa3-4fd1-a596-c1365da8808a" />
+<img width="1043" height="119" alt="image" src="https://github.com/user-attachments/assets/26c267fd-6e39-42f5-bbdb-9711566f12c5" />
+<img width="1043" height="457" alt="image" src="https://github.com/user-attachments/assets/082d6a5e-96a0-4989-9620-0155a6cc8461" />
+<img width="1043" height="123" alt="image" src="https://github.com/user-attachments/assets/15a5548b-e7e0-4515-9c62-d87991974ac0" />
+<img width="1043" height="175" alt="image" src="https://github.com/user-attachments/assets/ddb9e3b4-7217-499b-bbf1-658d9dd6aa75" />
+<img width="1043" height="148" alt="image" src="https://github.com/user-attachments/assets/24fc2ad0-af11-4b46-888b-361796ad7c0d" />
+
 
   - Frontend Integration Test Result
-<img width="1219" height="345" alt="스크린샷 2025-11-16 204249" src="https://github.com/user-attachments/assets/8e1f4c9b-49af-4b41-93e9-6115cf52de00" />
+<img width="722" height="271" alt="image" src="https://github.com/user-attachments/assets/da8e6bfa-fb00-436e-b210-336e7ae4bc10" />
+
 
 - Backend
 

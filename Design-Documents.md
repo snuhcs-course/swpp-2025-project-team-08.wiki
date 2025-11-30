@@ -7,7 +7,7 @@
 | 2.1.0   | 19 Oct 2025 | Fix Backend Class Diagram/DB Model|
 | 3.1.0   | 02 Nov 2025 | Fix Testing Plan, Update System Architecture, Add Data Pipeline Class Diagram |
 | 4.0.0   | 16 Nov 2025 | Fix Architecture, Class Diagram |
-| 5.0.0   | 30 Nov 2025 | Update Data Pipeline Class Diagram, Recommendation Algorithm |
+| 5.0.0   | 30 Nov 2025 | Update BE/Data Pipeline Class Diagram, DB Diagram, Recommendation Algorithm |
 
 
 
@@ -58,7 +58,7 @@ The data pipeline class diagram consists of mainly three kind of classes.
 ### 2.2.4. DB Model
 **DB Schema**
 
-<img style="max-width: 100%; height: auto;" alt="itdadbdiagram" src="https://github.com/user-attachments/assets/2a1273e5-9e44-45db-b2ee-bc0f35960e09" />
+<img style="max-width: 100%; height: auto;" alt="itdadbdiagram" src="https://github.com/user-attachments/assets/f7342d87-6144-48d1-843a-597acb6b79e7" />
 
 - The program_example is for the initial user preference.
 - The feed_cache is the programs' recommendation order for a user.

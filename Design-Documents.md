@@ -8,7 +8,7 @@
 | 3.1.0   | 02 Nov 2025 | Fix Testing Plan, Update System Architecture, Add Data Pipeline Class Diagram |
 | 4.0.0   | 16 Nov 2025 | Fix Architecture, Class Diagram |
 | 5.0.0   | 30 Nov 2025 | Update BE/Data Pipeline Class Diagram, DB Diagram, Recommendation Algorithm |
-
+| 5.0.1   | 30 Nov 2025 | Update Testing Plan |
 
 
 

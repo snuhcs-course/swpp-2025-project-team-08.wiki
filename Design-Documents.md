@@ -126,24 +126,24 @@ The following 5 user stories have been selected for User Acceptance Testing (UAT
 
 1. User Story 5.1.2: Personalized Policy Recommendation
 - As a senior looking for welfare benefits, I want to view personalized welfare policies based on the personal information I entered, so that I can quickly find the policies I need.
-- Given the users are signing up, When they enter and select their personalized characteristics, Then they can see the personalized program recommendation on the home page.
+  - Given the users are signing up, When they enter and select their personalized characteristics, Then they can see the personalized program recommendation on the home page.
 
 2. User Story 5.1.3: Policy Details and AI Summary
 - As a user who finds complex policy documents difficult to understand, I want to view AI-generated summaries and well-organized detailed information on the policy detail page, so that I can easily understand the policy and determine my eligibility.
-Given A user is interested in a specific policy from the policy feed, When The user taps on a policy card, Then Policy Detail page with AI-generated summary is displayed along with well-organized detailed information including eligibility requirements, application methods, and deadlines.
+  - Given A user is interested in a specific policy from the policy feed, When The user taps on a policy card, Then Policy Detail page with AI-generated summary is displayed along with well-organized detailed information including eligibility requirements, application methods, and deadlines.
 
 3. User Story 5.1.4: Keyword Search and Result Sorting
 - As a user looking for specific welfare benefits, I want to search for policies by entering keywords and sort results by relevance or recency,
 So that I can quickly find the information I need.
-- Given A user is on the search page, When The user selects a recommended keyword chip or enters a keyword in the search bar and searches, Then A list of relevant policies is displayed, sorted by relevance or recency.
+  - Given A user is on the search page, When The user selects a recommended keyword chip or enters a keyword in the search bar and searches, Then A list of relevant policies is displayed, sorted by relevance or recency.
 
 4. User Story 5.1.5: Bookmark Management
 - As a user who wants to compare multiple policies, I want to bookmark policies of interest and view them later, So that I can revisit and compare them when needed.
-- Given the user is viewing a program card / program detail page, When they tap the bookmark icon, Then the policy is saved to a dedicated bookmark screen.
+  - Given the user is viewing a program card / program detail page, When they tap the bookmark icon, Then the policy is saved to a dedicated bookmark screen.
 
 5. User story 5.1.6 Accessibility Settings
 - As a senior user with poor vision, I want to adjust font size and enable dark mode on the profile page, So that I can use the app in a comfortable environment for my eyes.
-- Given A user is in the settings menu on the profile page, When The user changes font size or dark mode settings, Then The changes are immediately applied throughout the entire app.
+  - Given A user is in the settings menu on the profile page, When The user changes font size or dark mode settings, Then The changes are immediately applied throughout the entire app.
 
 For detailed acceptance criteria with Given-When-Then scenarios, please refer to the respective sections in the [Requirements & Specifications](https://github.com/snuhcs-course/swpp-2025-project-team-08/wiki/Requirements-&-Specifications#51-user-stories) document.
 

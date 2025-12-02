@@ -2422,3 +2422,38 @@
 * ⚠️ Blockers: None
 
 </details>
+
+<details>
+<summary>📅 2025-12-012 (10:45 – 11:00)</summary>
+
+**🧑‍💻 류선재**
+
+* ✅ Yesterday: None
+* 🔧 Today: Fix UAT
+* ⚠️ Blockers: None
+
+**🧑‍💻 박원석**
+
+* ✅ Yesterday: None
+* 🔧 Today: Fix UAT
+* ⚠️ Blockers: None
+
+**🧑‍💻 윤시헌**
+
+* ✅ Yesterday: None
+* 🔧 Today: Fix UAT
+* ⚠️ Blockers: None
+
+**🧑‍💻 이승엽**
+
+* ✅ Yesterday: None
+* 🔧 Today: Prepare UAT
+* ⚠️ Blockers: None
+
+**🧑‍💻 이재민**
+
+* ✅ Yesterday: None
+* 🔧 Today: Write Design Pattern Report
+* ⚠️ Blockers: None
+
+</details>

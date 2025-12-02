@@ -150,7 +150,7 @@ For detailed acceptance criteria with Given-When-Then scenarios, please refer to
 |    Unit Test    | Screen-specific ViewModels: state reducers, input validation, mapping/parsing, side-effect triggers, error/loading states, navigation intents. | We unit-test by decomposing each screen’s ViewModel into granular responsibilities and verifying each behavior with mocked repositories and coroutine test utilities.             |
 | Integration Test | Verify ViewModel↔Repository interactions, correct API mapping and error propagation, state→UI rendering, navigation intents, and caching/retry behavior.                                                                                                                                                                      | Run with real/fake repositories and mocked network cases (success/failure/latency) to assert UiState transitions, UI behavior, side effects, and navigation outcomes. |
   - Frontend Unit Test Result 
-<img width="666" height="140" alt="image" src="https://github.com/user-attachments/assets/639c3e8f-22b2-46a7-bcdd-3807989eef95" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/639c3e8f-22b2-46a7-bcdd-3807989eef95" />
 <img width="1043" height="125" alt="image" src="https://github.com/user-attachments/assets/5d7f0a7e-6390-4784-8063-c4d566e0feec" />
 <img width="1043" height="100" alt="image" src="https://github.com/user-attachments/assets/7a52105d-4eec-4417-bec7-8604f7e2e952" />
 <img width="1043" height="119" alt="image" src="https://github.com/user-attachments/assets/2c410d0d-dfa3-4fd1-a596-c1365da8808a" />
@@ -162,7 +162,7 @@ For detailed acceptance criteria with Given-When-Then scenarios, please refer to
 
 
   - Frontend Integration Test Result
-<img width="1200" height="252" alt="image" src="https://github.com/user-attachments/assets/2eec1b21-65cc-425a-a444-995705d51b28" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/2eec1b21-65cc-425a-a444-995705d51b28" />
 
 
 - Backend

@@ -9,6 +9,7 @@
 | 4.0.0   | 16 Nov 2025 | Fix Architecture, Class Diagram |
 | 5.0.0   | 30 Nov 2025 | Update BE/Data Pipeline Class Diagram, DB Diagram, Recommendation Algorithm |
 | 5.0.1   | 30 Nov 2025 | Update Testing Plan |
+| 5.0.2   | 02 Dec 2025 | Update Testing Results |
 
 
 

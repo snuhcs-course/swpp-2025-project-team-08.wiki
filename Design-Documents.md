@@ -71,18 +71,18 @@ We designed the following recommendation algorithm during Iteration 4. The imple
 
 ### Overall Recommendation Process
 
-<img width="100%" height="auto" alt="recommendation-1" src="https://github.com/user-attachments/assets/7d049280-c0fa-48aa-a80b-375460c15751" />
+<img width="100%" height="auto" alt="Screenshot 2025-12-03 at 3 59 47 PM" src="https://github.com/user-attachments/assets/1118859b-f0ee-47a0-bb4f-17479261a8e4" />
 
-<img width="100%" height="auto" alt="recommendation-2" src="https://github.com/user-attachments/assets/1b774a22-d048-45b2-ad18-179be5b3362e" />
+<img width="100%" height="auto" alt="Screenshot 2025-12-03 at 4 00 15 PM" src="https://github.com/user-attachments/assets/891cc85c-5417-4002-b727-1de823546590" />
 
 ### Stage 1: Candidate Generation
 
 1.  A **"User x Program" Two-Tower Model** is used to perform an initial ranking.
-2.  This stage filters the entire list down to the **Top 500** most relevant programs for the user.
+2.  This stage filters the entire list down to the **Top 300** most relevant programs for the user.
 
 ### Stage2: Re-ranking (Detailed Scoring)
 
-1.  **Parallel Scoring:** The 800 programs are evaluated by three separate Two-Tower Models based on specific user interactions:
+1.  **Parallel Scoring:** The 500 programs are evaluated by three separate Two-Tower Models based on specific user interactions:
     * **"Liked" Program x Program:** Generates score **L**
     * **"Bookmarked" Program x Program:** Generates score **B**
     * **"See Less" Program x Program:** Generates score **S**
@@ -91,7 +91,7 @@ We designed the following recommendation algorithm during Iteration 4. The imple
 
     `Metric = w_l*L + w_b*B + w_u*U - w_s*S`
 
-3.  **Final Selection:** The 800 programs are ordered by this final metric, and the **Top 500 Ordered Programs** are selected as the final recommendation list.
+3.  **Final Selection:** The 500 programs are ordered by this final metric, and the **Top 300 Ordered Programs** are selected as the final recommendation list.
 
 
 # 3. Testing Plan

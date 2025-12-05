@@ -2505,8 +2505,8 @@
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Fix UAT
+* 🔧 Today: Make poster
 * ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
@@ -2539,8 +2539,8 @@
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Make poster
+* 🔧 Today: Fix tag
 * ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
@@ -2573,8 +2573,8 @@
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Fix tag
+* 🔧 Today: None
 * ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**

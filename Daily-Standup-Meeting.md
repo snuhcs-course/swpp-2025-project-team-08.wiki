@@ -2424,6 +2424,40 @@
 </details>
 
 # 
+<details>
+<summary>📅 2025-12-01 (10:45 – 11:00)</summary>
+
+**🧑‍💻 류선재**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 박원석**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 윤시헌**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이승엽**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이재민**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+</details>
 
 <details>
 <summary>📅 2025-12-02 (10:45 – 11:00)</summary>
@@ -2456,6 +2490,177 @@
 
 * ✅ Yesterday: None
 * 🔧 Today: Write Design Pattern Report
+* ⚠️ Blockers: None
+
+</details>
+
+<details>
+<summary>📅 2025-12-03 (10:45 – 11:00)</summary>
+
+**🧑‍💻 류선재**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 박원석**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 윤시헌**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이승엽**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이재민**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+</details>
+<details>
+<summary>📅 2025-12-04 (10:45 – 11:00)</summary>
+
+**🧑‍💻 류선재**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 박원석**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 윤시헌**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이승엽**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이재민**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+</details>
+<details>
+<summary>📅 2025-12-05 (10:45 – 11:00)</summary>
+
+**🧑‍💻 류선재**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 박원석**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 윤시헌**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이승엽**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이재민**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+</details>
+<details>
+<summary>📅 2025-12-06 (10:45 – 11:00)</summary>
+
+**🧑‍💻 류선재**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 박원석**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 윤시헌**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이승엽**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이재민**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+</details>
+<details>
+<summary>📅 2025-12-07 (10:45 – 11:00)</summary>
+
+**🧑‍💻 류선재**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 박원석**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 윤시헌**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이승엽**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
+* ⚠️ Blockers: None
+
+**🧑‍💻 이재민**
+
+* ✅ Yesterday: None
+* 🔧 Today: 
 * ⚠️ Blockers: None
 
 </details>

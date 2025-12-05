@@ -2430,31 +2430,31 @@
 **🧑‍💻 류선재**
 
 * ✅ Yesterday: None
-* 🔧 Today: 
+* 🔧 Today: None
 * ⚠️ Blockers: None
 
 **🧑‍💻 박원석**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Fix BE design docs
+* 🔧 Today: None
 * ⚠️ Blockers: None
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Design Pattern Report
+* 🔧 Today: None
 * ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
 
 * ✅ Yesterday: None
-* 🔧 Today: 
+* 🔧 Today: None
 * ⚠️ Blockers: None
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Finalizing iter5
+* 🔧 Today: Write Design Pattern Report
 * ⚠️ Blockers: None
 
 </details>
@@ -2523,8 +2523,8 @@
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Write Design Pattern Report
+* 🔧 Today: Fix network error handling
 * ⚠️ Blockers: None
 
 </details>
@@ -2557,8 +2557,8 @@
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Fix errors & UAT preparation
+* 🔧 Today: make Poster
 * ⚠️ Blockers: None
 
 </details>
@@ -2591,8 +2591,8 @@
 
 **🧑‍💻 이재민**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: make Poster
+* 🔧 Today: fix errors based on UAT feedback
 * ⚠️ Blockers: None
 
 </details>

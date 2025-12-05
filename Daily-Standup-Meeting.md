@@ -2511,8 +2511,8 @@
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Fix UAT
+* 🔧 Today: Simulate UAT
 * ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
@@ -2545,8 +2545,8 @@
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Simulate UAT
+* 🔧 Today: Debug Search
 * ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
@@ -2579,8 +2579,8 @@
 
 **🧑‍💻 윤시헌**
 
-* ✅ Yesterday: None
-* 🔧 Today: 
+* ✅ Yesterday: Debug Search
+* 🔧 Today: fix errors based on UAT feedback
 * ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**

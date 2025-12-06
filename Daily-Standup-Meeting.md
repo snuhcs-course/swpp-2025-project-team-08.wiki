@@ -2614,7 +2614,7 @@
 **🧑‍💻 윤시헌**
 
 * ✅ Yesterday: None
-* 🔧 Today: 
+* 🔧 Today: fix errors based on UAT feedback
 * ⚠️ Blockers: None
 
 **🧑‍💻 이승엽**
@@ -2626,7 +2626,7 @@
 **🧑‍💻 이재민**
 
 * ✅ Yesterday: None
-* 🔧 Today: 
+* 🔧 Today: fix errors based on UAT feedback
 * ⚠️ Blockers: None
 
 </details>

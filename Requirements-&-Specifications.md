@@ -9,6 +9,7 @@
 | 1.1.3   | 15 Nov 2025 | Delete user story about deprecated old plan |
 | 1.2.0   | 15 Nov 2025 | Focus target customers on elderly welfare |
 | 1.2.1   | 16 Nov 2025 | Modify Wireframe |
+| 1.3.0   | 07 Dev 2025 | Modify Subtle Values |
 
 # 2. Project Abstract
 

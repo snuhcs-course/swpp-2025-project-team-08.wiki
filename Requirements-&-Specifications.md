@@ -161,7 +161,7 @@ No. | Requirement | Details with Metric & Target Value
 # 7. User Interface Requirements
 ### 7.1 잇다 overall interface
 
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/ffde22b1-02aa-4918-b9fa-c0cf038e22a8" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/67a103a4-048a-4757-ac0b-6d6eb15c7116" />
 
 ### 7.2 Error handling at auth
 

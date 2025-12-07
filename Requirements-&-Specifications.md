@@ -151,7 +151,7 @@ By offering user-friendly UX/UI and eliminating redundant features, processes, a
 # 6. Non-functional Requirements
 No. | Requirement | Details with Metric & Target Value
 -- | -- | --
-1 | Information Reliability & Accuracy | Data Synchronization Interval: Policy information must be reflected in the system within $1$ hour of being updated in official government sources.   Data Accuracy: The policy information discrepancy rate must be less than $0.05\%$.
+1 | Information Reliability & Accuracy | Data Synchronization Interval: Policy information must be reflected in the system everyday from official government sources.   Data Accuracy: There must be no policy information discrepancy ($0$%).
 2 | Intuitive User Interface (Usability) | Key Task Completion Time: Novice users must be able to find and understand a personalized policy within $90$ seconds of installing the app.   LLM Response Latency: The response latency for the LLM-based summarization feature must be under $2$ seconds.
 3 | Accessibility | Font Size Adjustment: Users must be able to freely adjust their preferred font size in the app settings, with changes immediately reflected throughout the entire app.<br>Dark Mode Support: Dark mode must be provided for users with poor vision, and settings changes must be applied immediately.
 4 | Security & Data Protection | As the service handles highly sensitive personal information, security is a critical requirement. All sensitive user data stored across servers will be protected with encryption, while JWT token-based access control will be enforced to safeguard all sensitive API endpoints. $100\%$ of sensitive API calls must pass JWT token validation, with a validation time of $100$ milliseconds or less.
